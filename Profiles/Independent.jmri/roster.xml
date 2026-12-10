@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet href="/xml/XSLT/roster2array.xsl" type="text/xsl"?>
 <roster-config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://jmri.org/xml/schema/roster.xsd">
-  <!--Written by JMRI version 5.19.1+R873303dbb6 on Sun Nov 22 15:08:26 PST 2026-->
+  <!--Written by JMRI version 5.19.1+R873303dbb6 on Thu Dec 10 14:52:41 PST 2026-->
   <roster>
     <locomotive id="AMT 114" fileName="AMT_114.xml" roadNumber="114" roadName="Amtrak" mfg="Athearn Genesis" owner="254 Aaron Gold" model="P42DC" dccAddress="114" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
       <dateUpdated>2026-08-29T21:05:14.709+00:00</dateUpdated>
@@ -381,6 +381,24 @@
         <functionlabel num="27" lockable="true" visible="true" functionImage="" functionImageSelected="">RPM-</functionlabel>
       </functionlabels>
       <soundlabels />
+    </locomotive>
+    <locomotive id="AMT 496" fileName="AMT_496.xml" roadNumber="496" roadName="Amtrak" mfg="Rapido" owner="254 Aaron Gold" model="EMD E8A" dccAddress="496" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2026-11-28T23:07:51.959+00:00</dateUpdated>
+      <decoder model="LokSound 5 DCC" family="ESU LokSound 5" comment="" maxFnNum="31" />
+      <locoaddress>
+        <dcclocoaddress number="496" longaddress="yes" />
+        <number>496</number>
+        <protocol>dcc_long</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="0" lockable="true" visible="true" functionImage="" functionImageSelected="">Light</functionlabel>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">Bell</functionlabel>
+        <functionlabel num="2" lockable="false" visible="true" functionImage="" functionImageSelected="">Horn</functionlabel>
+      </functionlabels>
+      <soundlabels>
+        <soundlabel num="33">Automatic brake sound</soundlabel>
+        <soundlabel num="34">Gear shift sound</soundlabel>
+      </soundlabels>
     </locomotive>
     <locomotive id="AMT 505" fileName="AMT_505.xml" roadNumber="505" roadName="Amtrak" mfg="Athearn Genesis" owner="254 Aaron Gold" model="SDP40F" dccAddress="505" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
       <dateUpdated>2026-02-08T03:58:25.168+00:00</dateUpdated>
@@ -1527,7 +1545,7 @@ Unit TE: 22 / 18 / 15</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 21A" fileName="ATSF_21A.xml" roadNumber="21A" roadName="ATSF" mfg="Athearn Genesis" owner="209 Bruce Bloch" model="F3B" dccAddress="21" comment="Do not separate from ATSF 21L, &lt;?p?&gt;ATSF 21B, and ATSF 21C" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.374+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:04:44.015+00:00</dateUpdated>
       <decoder model="ECO-100 Diesel" family="Econami Diesel" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="21" longaddress="no" />
@@ -1562,12 +1580,12 @@ Unit TE: 22 / 18 / 15</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>100 / 74</value>
+          <value>74 / 64 / 54</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 21B" fileName="ATSF_21B.xml" roadNumber="21B" roadName="ATSF" mfg="Athearn Genesis" owner="209 Bruce Bloch" model="F3B" dccAddress="21" comment="Do not separate from ATSF 21L, &lt;?p?&gt;ATSF 21A, and ATSF 21C" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.384+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:05:03.833+00:00</dateUpdated>
       <decoder model="ECO-100 Diesel" family="Econami Diesel" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="21" longaddress="no" />
@@ -1602,12 +1620,12 @@ Unit TE: 22 / 18 / 15</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>100 / 74</value>
+          <value>74 / 64 / 54</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 21C" fileName="ATSF_21C.xml" roadNumber="21C" roadName="ATSF" mfg="Athearn Genesis" owner="209 Bruce Bloch" model="F3A" dccAddress="21" comment="Do not separate from ATSF 21L, &lt;?p?&gt;ATSF 21A, and ATSF 21B" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.394+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:05:19.748+00:00</dateUpdated>
       <decoder model="MC2H104AT" family="MC Motor Decoders" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="21" longaddress="no" />
@@ -1623,12 +1641,12 @@ Unit TE: 22 / 18 / 15</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>100 / 74</value>
+          <value>74 / 64 / 54</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 21L" fileName="ATSF_21L.xml" roadNumber="21L" roadName="ATSF" mfg="Athearn Genesis" owner="209 Bruce Bloch" model="F3A" dccAddress="21" comment="Do not separate from ATSF 21A, &lt;?p?&gt;ATSF 21B, and ATSF 21C" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.405+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:05:49.500+00:00</dateUpdated>
       <decoder model="MC2H104AT" family="MC Motor Decoders" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="21" longaddress="no" />
@@ -1644,12 +1662,12 @@ Unit TE: 22 / 18 / 15</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>100 / 74</value>
+          <value>74 / 64 / 54</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 2240" fileName="ATSF_2240.xml" roadNumber="2240" roadName="ATSF" mfg="Bachmann" owner="190 Brian Neely" model="0-6-0 Side Tank" dccAddress="2240" comment="YARD ENGINE ONLY" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.417+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:04:25.401+00:00</dateUpdated>
       <decoder model="4 function decoder (36-550)" family="E-Z Command decoders" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="2240" longaddress="yes" />
@@ -1665,7 +1683,7 @@ Unit TE: 22 / 18 / 15</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>TE: 3 / 2 / 1</value>
+          <value>3 / 2 / 1</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
@@ -2634,7 +2652,7 @@ Unit TE: 15 / 12 / 10</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 3278" fileName="ATSF_3278.xml" roadNumber="3278" roadName="ATSF" mfg="Broadway Limited" owner="190 Brian Neely" model="2-8-2 Light Mikado" dccAddress="3278" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.587+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:06:11.115+00:00</dateUpdated>
       <decoder model="Steam" family="Paragon 3" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="3278" longaddress="yes" />
@@ -2680,7 +2698,7 @@ Unit TE: 15 / 12 / 10</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>22 / 15</value>
+          <value>22 / 18 /  15</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
@@ -2778,7 +2796,7 @@ GROUP TE: 65 / 48</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 329" fileName="ATSF_329.xml" roadNumber="329" roadName="ATSF" mfg="Athearn RTR" owner="257 Chris Holt" model="GP60B" dccAddress="131" comment="Do not separate from ATSF 112, &lt;?p?&gt;ATSF 131, and ATSF 346" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.618+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:06:27.501+00:00</dateUpdated>
       <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="131" longaddress="yes" />
@@ -2794,7 +2812,7 @@ GROUP TE: 65 / 48</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>Group TE: 48 / 35</value>
+          <value>Group TE: 48 / 41 / 35</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
@@ -3284,7 +3302,7 @@ Unit TE: 31 / 26 / 21</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 3755" fileName="ATSF_3755.xml" roadNumber="3755" roadName="ATSF" mfg="Broadway Limited Paragon 1" owner="223 Dan Wexler" model="4-8-4 Northern" dccAddress="3755" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.719+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:06:36.103+00:00</dateUpdated>
       <decoder model="BLI ATSF 3751 4-8-4" family="QSI Steam" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="3755" longaddress="yes" />
@@ -3300,7 +3318,7 @@ Unit TE: 31 / 26 / 21</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>26 / 18</value>
+          <value>26 / 22 / 18</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:DW</key>
@@ -3466,7 +3484,7 @@ Unit TE: 31 / 26 / 21</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 3770" fileName="ATSF_3770.xml" roadNumber="3770" roadName="ATSF" mfg="Hallmark Brass" owner="257 Chris Holt" model="4-8-4 Northern" dccAddress="3770" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.749+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:06:53.798+00:00</dateUpdated>
       <decoder model="TSU-2200 Steam" family="Tsunami2 Steam" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="3770" longaddress="yes" />
@@ -3511,7 +3529,7 @@ Unit TE: 31 / 26 / 21</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>22 / 15</value>
+          <value>22 / 18 / 15</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
@@ -3707,7 +3725,7 @@ Unit TE: 31 / 26 / 21</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 4010" fileName="ATSF_4010.xml" roadNumber="4010" roadName="ATSF" mfg="Athearn RTR" owner="257 Chris Holt" model="SD39" dccAddress="4010" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.796+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:07:34.063+00:00</dateUpdated>
       <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="4010" longaddress="yes" />
@@ -3723,7 +3741,7 @@ Unit TE: 31 / 26 / 21</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>TE: 17 / 12</value>
+          <value>17 / 14 / 12</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
@@ -4057,7 +4075,7 @@ Unit TE: 31 / 26 / 21</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 5002" fileName="ATSF_5002.xml" roadNumber="5002" roadName="ATSF" mfg="Athearn RTR" owner="257 Chris Holt" model="SD40" dccAddress="5002" comment="Do not separate from ATSF 5058, &lt;?p?&gt;ATSF 5092, and ATSF 5039." developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.879+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:08:46.216+00:00</dateUpdated>
       <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5002" longaddress="yes" />
@@ -4077,8 +4095,8 @@ Unit TE: 31 / 26 / 21</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>20 / 13
-Group TE: 57 / 41</value>
+          <value>20 / 16 / 13
+Group TE: 57 / 49 / 41</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>physicsPowerUnit</key>
@@ -4095,7 +4113,7 @@ Group TE: 57 / 41</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 5039" fileName="ATSF_5039.xml" roadNumber="5039" roadName="ATSF" mfg="Athearn RTR" owner="257 Chris Holt" model="SD40-2" dccAddress="5039" comment="Do not separate from ATSF 5058, &lt;?p?&gt;ATSF 5002, and ATSF 5092." developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.886+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:08:34.657+00:00</dateUpdated>
       <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5039" longaddress="yes" />
@@ -4111,7 +4129,7 @@ Group TE: 57 / 41</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>20 / 13
+          <value>20 / 16 /13
 Group TE: 57 / 41</value>
         </keyvaluepair>
       </attributepairs>
@@ -4159,7 +4177,7 @@ Group TE: 57 / 41</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 5126" fileName="ATSF_5126.xml" roadNumber="5126" roadName="ATSF" mfg="Scale Trains" owner="148 Kevin Schiller" model="SD 40-2" dccAddress="5126" comment="" developerID="-1" manufacturerID="151" productID="33554588" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.912+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:08:59.580+00:00</dateUpdated>
       <decoder model="LokSound 5 DCC" family="ESU LokSound 5" comment="" maxFnNum="31" />
       <locoaddress>
         <dcclocoaddress number="5126" longaddress="yes" />
@@ -4182,7 +4200,7 @@ Group TE: 57 / 41</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>24 16</value>
+          <value>24 / 20 / 16</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:ON LAYOUT</key>
@@ -4191,7 +4209,7 @@ Group TE: 57 / 41</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 5128" fileName="ATSF_5128.xml" roadNumber="5128" roadName="ATSF" mfg="Scale Trains" owner="148 Kevin Schiller" model="SD 40-2" dccAddress="5128" comment="" developerID="-1" manufacturerID="151" productID="33554493,33554503,33554538" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:25.942+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:09:04.070+00:00</dateUpdated>
       <decoder model="LokSound V4.0" family="ESU LokSound V4.0" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5128" longaddress="yes" />
@@ -4215,7 +4233,7 @@ Group TE: 57 / 41</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>24 /  20 /  16 (2.25)</value>
+          <value>24 / 20 /  16 (2.25)</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:ON LAYOUT</key>
@@ -4252,7 +4270,7 @@ Group TE: 57 / 41</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 5130" fileName="ATSF_5130.xml" roadNumber="5130" roadName="ATSF" mfg="Scale Trains" owner="148 Kevin Schiller" model="SD 40-2" dccAddress="5130" comment="" developerID="-1" manufacturerID="151" productID="33554588" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:26.006+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:09:13.390+00:00</dateUpdated>
       <decoder model="LokSound 5 DCC" family="ESU LokSound 5" comment="" maxFnNum="31" />
       <locoaddress>
         <dcclocoaddress number="5130" longaddress="yes" />
@@ -4275,7 +4293,7 @@ Group TE: 57 / 41</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>24 16</value>
+          <value>24 / 20 / 16</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:ON LAYOUT</key>
@@ -4284,7 +4302,7 @@ Group TE: 57 / 41</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 5142" fileName="ATSF_5142.xml" roadNumber="5142" roadName="ATSF" mfg="Scale Trains" owner="148 Kevin Schiller" model="SD40-2" dccAddress="5142" comment="" developerID="-1" manufacturerID="151" productID="33554588" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:26.045+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:09:20.533+00:00</dateUpdated>
       <decoder model="LokSound 5 DCC" family="ESU LokSound 5" comment="" maxFnNum="31" />
       <locoaddress>
         <dcclocoaddress number="5142" longaddress="yes" />
@@ -4307,7 +4325,7 @@ Group TE: 57 / 41</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>24 /  20 /  16</value>
+          <value>24 / 20 / 16</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:ON LAYOUT</key>
@@ -4382,7 +4400,7 @@ Group TE: 57 / 41</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 5155" fileName="ATSF_5155.xml" roadNumber="5155" roadName="ATSF" mfg="Scale Trains" owner="148 Kevin Schiller" model="SD40-2" dccAddress="5155" comment="" developerID="-1" manufacturerID="151" productID="33554588" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:26.073+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:09:31.387+00:00</dateUpdated>
       <decoder model="LokSound 5 DCC" family="ESU LokSound 5" comment="" maxFnNum="31" />
       <locoaddress>
         <dcclocoaddress number="5155" longaddress="yes" />
@@ -4405,7 +4423,7 @@ Group TE: 57 / 41</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>26 /  20 /  18</value>
+          <value>26 / 20 / 18</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:ON LAYOUT</key>
@@ -4473,7 +4491,7 @@ Group TE: 57 / 41</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 5260" fileName="ATSF_5260.xml" roadNumber="5260" roadName="ATSF" mfg="Athearn" owner="273 Mark Cheer" model="SDP40Fu" dccAddress="5260" comment="" developerID="-1" manufacturerID="141" productID="852005" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-11-13T22:28:12.253+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:09:41.166+00:00</dateUpdated>
       <decoder model="MC1H104P21" family="MC Motor Decoders" comment="F5 Beacon" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5260" longaddress="yes" />
@@ -4489,7 +4507,7 @@ Group TE: 57 / 41</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>28 /  24 /  20</value>
+          <value>28 / 24 / 20</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
@@ -4590,7 +4608,7 @@ Group TE: 57 / 41</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 5516" fileName="ATSF_5516.xml" roadNumber="5516" roadName="ATSF" mfg="OMI" owner="148 Kevin Schiller" model="SD45-2B" dccAddress="5516" comment="" developerID="-1" manufacturerID="141" productID="2102" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-04-04T21:21:20.941+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:09:49.999+00:00</dateUpdated>
       <decoder model="TSU-1100 EMD-2 Diesels" family="Tsunami2 Diesel" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5516" longaddress="yes" />
@@ -4635,7 +4653,7 @@ Group TE: 57 / 41</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>26 /  22 /  18</value>
+          <value>26 / 22 / 18</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:ON LAYOUT</key>
@@ -4644,7 +4662,7 @@ Group TE: 57 / 41</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 5536" fileName="ATSF_5536.xml" roadNumber="5536" roadName="ATSF" mfg="Scale Trains" owner="148 Kevin Schiller" model="SD 45" dccAddress="5536" comment="" developerID="-1" manufacturerID="151" productID="33554588" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:26.289+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:10:06.924+00:00</dateUpdated>
       <decoder model="LokSound 5 DCC" family="ESU LokSound 5" comment="" maxFnNum="31" />
       <locoaddress>
         <dcclocoaddress number="5536" longaddress="yes" />
@@ -4667,7 +4685,7 @@ Group TE: 57 / 41</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>28 20</value>
+          <value>28 / 24 / 20</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:ON LAYOUT</key>
@@ -4876,7 +4894,7 @@ Group TE: 57 / 41</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 5956" fileName="ATSF_5956.xml" roadNumber="5956" roadName="ATSF" mfg="Athearn" owner="273 Mark Cheer" model="F45u" dccAddress="5956" comment="" developerID="-1" manufacturerID="141" productID="852005" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-11-13T22:28:17.885+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:10:23.092+00:00</dateUpdated>
       <decoder model="MC1H104P21" family="MC Motor Decoders" comment="F5 Beacon" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5956" longaddress="yes" />
@@ -4892,12 +4910,12 @@ Group TE: 57 / 41</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>28 /  24 /  20</value>
+          <value>28 / 24 / 20</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 5959" fileName="ATSF_5959.xml" roadNumber="5959" roadName="ATSF" mfg="Athearn" owner="223 Dan Wexler" model="F45" dccAddress="5959" comment="Do not separate from &lt;?p?&gt;ATSF 5963 &amp; ATSF 5501" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:26.400+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:10:38.821+00:00</dateUpdated>
       <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5959" longaddress="yes" />
@@ -4913,7 +4931,7 @@ Group TE: 57 / 41</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>Group TE: 44 / 31</value>
+          <value>Group TE: 44 / 37 / 31</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:DW</key>
@@ -4922,7 +4940,7 @@ Group TE: 57 / 41</value>
       </attributepairs>
     </locomotive>
     <locomotive id="ATSF 5963" fileName="ATSF_5963.xml" roadNumber="5963" roadName="ATSF" mfg="Athearn" owner="223 Dan Wexler" model="F45" dccAddress="5963" comment="Do not separate from ATSF 5501l" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-12T06:39:09.084+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:11:00.932+00:00</dateUpdated>
       <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5963" longaddress="yes" />
@@ -4938,8 +4956,8 @@ Group TE: 57 / 41</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>TE</key>
-          <value>22 / 15
-Group TE: 44 / 31</value>
+          <value>22 / 18 / 15
+Group TE: 44 / 37 / 31</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:DW</key>
@@ -9271,7 +9289,7 @@ Group TE: 65 / 48</value>
       </attributepairs>
     </locomotive>
     <locomotive id="CB&amp;Q 135" fileName="CB_Q_135.xml" roadNumber="135" roadName="Chicago, Burlington &amp; Quincy" mfg="Athearn" owner="148 Kevin Schiller" model="F3A" dccAddress="135" comment="" developerID="-1" manufacturerID="141" productID="2115" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-11-22T23:07:01.901+00:00</dateUpdated>
+      <dateUpdated>2026-06-27T21:14:21.430+00:00</dateUpdated>
       <decoder model="TSU-PNP8 EMD-2 Diesels" family="Tsunami2 Diesel" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="135" longaddress="yes" />
@@ -9465,7 +9483,7 @@ Group TE: 65 / 48</value>
       </attributepairs>
     </locomotive>
     <locomotive id="CB&amp;Q 164" fileName="CB_Q_164.xml" roadNumber="164" roadName="Chicago, Burlington &amp; Quincy" mfg="Athearn" owner="148 Kevin Schiller" model="F7A" dccAddress="164" comment="F5 Gyralight" developerID="-1" manufacturerID="141" productID="2115" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-11-22T23:08:16.276+00:00</dateUpdated>
+      <dateUpdated>2026-06-27T21:13:54.338+00:00</dateUpdated>
       <decoder model="TSU-PNP8 EMD-2 Diesels" family="Tsunami2 Diesel" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="164" longaddress="yes" />
@@ -10961,7 +10979,7 @@ Group TE: 65 / 48</value>
       </attributepairs>
     </locomotive>
     <locomotive id="CP 7010" fileName="CP_7010.xml" roadNumber="7010" roadName="Canadian Pacific" mfg="Athearn Genesis" owner="217 Peter Ely" model="SD70ACU" dccAddress="7010" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-11-22T23:03:27.103+00:00</dateUpdated>
+      <dateUpdated>2026-02-08T03:58:28.570+00:00</dateUpdated>
       <decoder model="TSU-GN2208 SD70ACU" family="Tsunami2 Diesel OEM Genesis" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="7010" longaddress="yes" />
@@ -11108,7 +11126,7 @@ Group TE: 65 / 48</value>
       </attributepairs>
     </locomotive>
     <locomotive id="CP 7022" fileName="CP_7022.xml" roadNumber="7022" roadName="Canadian Pacific" mfg="Athearn Genesis" owner="217 Peter Ely" model="SD70ACU" dccAddress="7022" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-11-22T23:02:29.782+00:00</dateUpdated>
+      <dateUpdated>2026-02-08T03:58:28.581+00:00</dateUpdated>
       <decoder model="TSU-GN2208 SD70ACU" family="Tsunami2 Diesel OEM Genesis" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="7022" longaddress="yes" />
@@ -13930,7 +13948,7 @@ Group TE: 52 / 45 / 38</value>
       </attributepairs>
     </locomotive>
     <locomotive id="DRGW 5332" fileName="DRGW_5332.xml" roadNumber="5332" roadName="D&amp;RGW" mfg="OMI" owner="148 Kevin Schiller" model="SD45" dccAddress="5332" comment="" developerID="-1" manufacturerID="151" productID="33554588,33554680,33554651" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-11-22T23:01:39.311+00:00</dateUpdated>
+      <dateUpdated>2026-02-08T03:58:29.614+00:00</dateUpdated>
       <decoder model="LokSound 5 DCC" family="ESU LokSound 5" comment="F5 mars light, F6 class lights" maxFnNum="31" />
       <locoaddress>
         <dcclocoaddress number="5332" longaddress="yes" />
@@ -23648,6 +23666,60 @@ Group TE: 41 / 30</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
+    <locomotive id="SP 355" fileName="SP_355.xml" roadNumber="355" roadName="Southern Pacific" mfg="Athearn" owner="148 Kevin Schiller" model="F7A" dccAddress="355" comment=" F5 Mars light" developerID="-1" manufacturerID="141" productID="2111" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2026-12-09T00:23:29.912+00:00</dateUpdated>
+      <decoder model="TSU-PNP8 EMD Diesels" family="Tsunami2 Diesel" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="355" longaddress="yes" />
+        <number>355</number>
+        <protocol>dcc_long</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="0" lockable="true" visible="true" functionImage="" functionImageSelected="">Headlight</functionlabel>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">Bell</functionlabel>
+        <functionlabel num="2" lockable="false" visible="true" functionImage="" functionImageSelected="">Horn</functionlabel>
+        <functionlabel num="3" lockable="true" visible="true" functionImage="" functionImageSelected="">Short Horn</functionlabel>
+        <functionlabel num="4" lockable="true" visible="true" functionImage="" functionImageSelected="">Dynamic Brake</functionlabel>
+        <functionlabel num="5" lockable="true" visible="true" functionImage="" functionImageSelected="">RPM+</functionlabel>
+        <functionlabel num="6" lockable="true" visible="true" functionImage="" functionImageSelected="">RPM-</functionlabel>
+        <functionlabel num="7" lockable="true" visible="true" functionImage="" functionImageSelected="">Dimmer</functionlabel>
+        <functionlabel num="8" lockable="true" visible="true" functionImage="" functionImageSelected="">Mute</functionlabel>
+        <functionlabel num="9" lockable="true" visible="true" functionImage="" functionImageSelected="">Xing Signal</functionlabel>
+        <functionlabel num="10" lockable="true" visible="true" functionImage="" functionImageSelected="">Straight to Eight</functionlabel>
+        <functionlabel num="11" lockable="true" visible="true" functionImage="" functionImageSelected="">Ind/Train Brake</functionlabel>
+        <functionlabel num="12" lockable="true" visible="true" functionImage="" functionImageSelected="">Brake Select</functionlabel>
+        <functionlabel num="13" lockable="true" visible="true" functionImage="" functionImageSelected="">Coupler</functionlabel>
+        <functionlabel num="14" lockable="true" visible="true" functionImage="" functionImageSelected="">Half Speed</functionlabel>
+        <functionlabel num="15" lockable="true" visible="true" functionImage="" functionImageSelected="">Handbrake</functionlabel>
+        <functionlabel num="16" lockable="true" visible="true" functionImage="" functionImageSelected="">HEP Mode</functionlabel>
+        <functionlabel num="17" lockable="true" visible="true" functionImage="" functionImageSelected="">Fuel Loading</functionlabel>
+        <functionlabel num="18" lockable="true" visible="true" functionImage="" functionImageSelected="">General Service</functionlabel>
+        <functionlabel num="20" lockable="true" visible="true" functionImage="" functionImageSelected="">Steam Generator</functionlabel>
+        <functionlabel num="21" lockable="true" visible="true" functionImage="" functionImageSelected="">Sander Valve</functionlabel>
+        <functionlabel num="22" lockable="true" visible="true" functionImage="" functionImageSelected="">Cab Chatter</functionlabel>
+        <functionlabel num="23" lockable="true" visible="true" functionImage="" functionImageSelected="">All Aboard</functionlabel>
+        <functionlabel num="24" lockable="true" visible="true" functionImage="" functionImageSelected="">FX3 Output</functionlabel>
+        <functionlabel num="25" lockable="true" visible="true" functionImage="" functionImageSelected="">FX4 Output</functionlabel>
+        <functionlabel num="26" lockable="true" visible="true" functionImage="" functionImageSelected="">FX5 Output</functionlabel>
+        <functionlabel num="27" lockable="true" visible="true" functionImage="" functionImageSelected="">FX6 Output</functionlabel>
+        <functionlabel num="28" lockable="true" visible="true" functionImage="" functionImageSelected="">FX7,8 Output</functionlabel>
+      </functionlabels>
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>TE</key>
+          <value>26 / 22 / 18</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>InspectionDate</key>
+          <value> 12 / 08 / 2026</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>RosterGroup:SP</key>
+          <value>yes</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
     <locomotive id="SP 3718" fileName="SP_3718.xml" roadNumber="3718" roadName="Southern Pacific" mfg="brass" owner="261 Mike Davis" model="2-10-2" dccAddress="3718" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
       <dateUpdated>2026-08-08T23:51:33.078+00:00</dateUpdated>
       <decoder model="TSU-2200 Steam" family="Tsunami2 Steam" comment="" maxFnNum="28" />
@@ -24773,7 +24845,7 @@ Group TE: 41 / 30</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 4461" fileName="SP_4461.xml" roadNumber="4461" roadName="Southern Pacific " mfg="WSM" owner="265 AJ Chier" model="4-8-4 GS6" dccAddress="4461" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:32.958+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:02:15.368+00:00</dateUpdated>
       <decoder model="TSU-2200 Steam-2" family="Tsunami2 Steam" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="4461" longaddress="yes" />
@@ -24814,11 +24886,40 @@ Group TE: 41 / 30</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>17 12</value>
+          <value>17 / 14 / 12</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
           <value>yes</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+    <locomotive id="SP 4604" fileName="SP_4604.xml" roadNumber="4604" roadName="Southern Pacific" mfg="Athearn" owner="Mark Cheer" model="C-50-7 Caboose" dccAddress="4604" comment="" developerID="-1" manufacturerID="11" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2026-11-29T01:16:53.552+00:00</dateUpdated>
+      <decoder model="Athearn Genesis Caboose" family="Rolling Stock Lighting" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="4604" longaddress="yes" />
+        <number>4604</number>
+        <protocol>dcc_long</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="0" lockable="true" visible="true" functionImage="" functionImageSelected="">Headlight</functionlabel>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">not used</functionlabel>
+        <functionlabel num="2" lockable="true" visible="true" functionImage="" functionImageSelected="">not used</functionlabel>
+        <functionlabel num="3" lockable="true" visible="true" functionImage="" functionImageSelected="">FWD Sec Marker</functionlabel>
+        <functionlabel num="4" lockable="true" visible="true" functionImage="" functionImageSelected="">REV Sec Marker</functionlabel>
+        <functionlabel num="5" lockable="true" visible="true" functionImage="" functionImageSelected="">Interior</functionlabel>
+        <functionlabel num="6" lockable="true" visible="true" functionImage="" functionImageSelected="">AUX Lights</functionlabel>
+      </functionlabels>
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>InspectedBy</key>
+          <value> 148</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>InspectionDate</key>
+          <value> 11-28-2026</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
@@ -25268,7 +25369,7 @@ Group TE: 41 / 30</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 5318" fileName="SP_5318.xml" roadNumber="5318" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD39" dccAddress="5318" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:33.124+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:53:00.305+00:00</dateUpdated>
       <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5318" longaddress="yes" />
@@ -25280,7 +25381,7 @@ Group TE: 41 / 30</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>20 / 13</value>
+          <value>20 / 16 / 13</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -25313,7 +25414,7 @@ Group TE: 41 / 30</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 5319" fileName="SP_5319.xml" roadNumber="5319" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD39" dccAddress="5319" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:33.164+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:53:19.125+00:00</dateUpdated>
       <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5319" longaddress="yes" />
@@ -25325,7 +25426,7 @@ Group TE: 41 / 30</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>20 / 13</value>
+          <value>20 / 16 / 13</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -25380,7 +25481,7 @@ Group TE: 41 / 30</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 5334" fileName="SP_5334.xml" roadNumber="5334" roadName="Southern Pacific" mfg="Proto 2000" owner="214 Don Philpott" model="SD9" dccAddress="5334" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:33.188+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:02:54.889+00:00</dateUpdated>
       <decoder model="WOW Diesel 121 SS4" family="WOW Diesel Sound Set 4" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5334" longaddress="yes" />
@@ -25412,7 +25513,7 @@ Group TE: 41 / 30</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>47 / 24 / 16</value>
+          <value>24 / 20 / 16</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -25525,7 +25626,7 @@ Group TE: 41 / 30</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 5387" fileName="SP_5387.xml" roadNumber="5387" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD40T-2" dccAddress="5387" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:33.217+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:52:51.885+00:00</dateUpdated>
       <decoder model="ECO-RTR SD40T-2 w/gyra" family="Econami Diesel OEM Athearn" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5387" longaddress="yes" />
@@ -25552,7 +25653,7 @@ Group TE: 41 / 30</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>26 17 12</value>
+          <value>24 / 20 / 16</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -25728,7 +25829,7 @@ Group TE: 41 / 30</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 5623" fileName="SP_5623.xml" roadNumber="5623" roadName="Southern Pacific" mfg="Athearn Genesis" owner="265 AJ Chier" model="GP9 Passenger" dccAddress="5623" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-11-22T22:54:45.579+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:52:19.925+00:00</dateUpdated>
       <decoder model="GP9" family="Tsunami Diesel Genesis OEM" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5623" longaddress="yes" />
@@ -25752,7 +25853,7 @@ Group TE: 41 / 30</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>TE 17/12</value>
+          <value>17 / 14 / 12</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -25917,7 +26018,7 @@ Group TE: 41 / 30</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 5671_2" fileName="SP_5671_2.xml" roadNumber="5671" roadName="Southern Pacific " mfg="Athearn Genesis" owner="265 AJ Chier" model="GP9" dccAddress="5671" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:33.416+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:01:55.259+00:00</dateUpdated>
       <decoder model="GP9" family="Tsunami Diesel Genesis OEM" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5671" longaddress="yes" />
@@ -25941,7 +26042,7 @@ Group TE: 41 / 30</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>17 /  14 /  12</value>
+          <value>17 / 14 / 12</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -25950,7 +26051,7 @@ Group TE: 41 / 30</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 5672" fileName="SP_5672.xml" roadNumber="5672" roadName="Southern Pacific" mfg="Athearn Genesis" owner="265 AJ Chier" model="GP9" dccAddress="5672" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-11-22T23:08:26.728+00:00</dateUpdated>
+      <dateUpdated>2026-02-08T03:58:33.428+00:00</dateUpdated>
       <decoder model="GP9" family="Tsunami Diesel Genesis OEM" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="5672" longaddress="yes" />
@@ -26205,7 +26306,7 @@ Group TE: 41 / 30</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 5924" fileName="SP_5924.xml" roadNumber="6035" roadName="Southern Pacific" mfg="ProtoCraft" owner="265 AJ Chier" model="PB2" dccAddress="6035" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:33.541+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:53:29.032+00:00</dateUpdated>
       <decoder model="LokSound 5 DCC" family="ESU LokSound 5" comment="" maxFnNum="31" />
       <locoaddress>
         <dcclocoaddress number="6035" longaddress="yes" />
@@ -26224,7 +26325,7 @@ Group TE: 41 / 30</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>28 / 20</value>
+          <value>28 / 24 / 20</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -26343,7 +26444,7 @@ Group TE: 41 / 30</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 6035" fileName="SP_6035.xml" roadNumber="6035" roadName="Southern Pacific" mfg="ProtoCraft" owner="265 AJ Chier" model="PA2" dccAddress="6035" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:33.581+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:53:45.735+00:00</dateUpdated>
       <decoder model="LokSound 5 DCC" family="ESU LokSound 5" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="6035" longaddress="yes" />
@@ -26362,7 +26463,7 @@ Group TE: 41 / 30</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>28 / 20</value>
+          <value>28 / 24 / 20</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -26423,7 +26524,7 @@ Group TE: 41 / 30</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 6042" fileName="SP_6042.xml" roadNumber="6042" roadName="Southern Pacific" mfg="Union Terminal" owner="148 Kevin Schiller" model="PA" dccAddress="6042" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-04-04T21:27:19.319+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:51:01.060+00:00</dateUpdated>
       <decoder model="LokSound Select" family="ESU LokSound Select" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="6042" longaddress="yes" />
@@ -26439,7 +26540,7 @@ Group TE: 41 / 30</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>TE: 24, 20, 16</value>
+          <value>24 / 20 / 16</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -26947,6 +27048,60 @@ Group TE: 44 / 37 / 31</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
+    <locomotive id="SP 6393" fileName="SP_6393.xml" roadNumber="6393" roadName="Southern Pacific" mfg="Athearn" owner="148 Kevin Schiller" model="F7A Ph2" dccAddress="6393" comment="" developerID="-1" manufacturerID="141" productID="2111" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2026-12-09T00:42:38.138+00:00</dateUpdated>
+      <decoder model="TSU-PNP8 EMD Diesels" family="Tsunami2 Diesel" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="6393" longaddress="yes" />
+        <number>6393</number>
+        <protocol>dcc_long</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="0" lockable="true" visible="true" functionImage="" functionImageSelected="">Headlight</functionlabel>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">Bell</functionlabel>
+        <functionlabel num="2" lockable="false" visible="true" functionImage="" functionImageSelected="">Horn</functionlabel>
+        <functionlabel num="3" lockable="true" visible="true" functionImage="" functionImageSelected="">Short Horn</functionlabel>
+        <functionlabel num="4" lockable="true" visible="true" functionImage="" functionImageSelected="">Dynamic Brake</functionlabel>
+        <functionlabel num="5" lockable="true" visible="true" functionImage="" functionImageSelected="">RPM+</functionlabel>
+        <functionlabel num="6" lockable="true" visible="true" functionImage="" functionImageSelected="">RPM-</functionlabel>
+        <functionlabel num="7" lockable="true" visible="true" functionImage="" functionImageSelected="">Dimmer</functionlabel>
+        <functionlabel num="8" lockable="true" visible="true" functionImage="" functionImageSelected="">Mute</functionlabel>
+        <functionlabel num="9" lockable="true" visible="true" functionImage="" functionImageSelected="">Xing Signal</functionlabel>
+        <functionlabel num="10" lockable="true" visible="true" functionImage="" functionImageSelected="">Straight to Eight</functionlabel>
+        <functionlabel num="11" lockable="true" visible="true" functionImage="" functionImageSelected="">Ind/Train Brake</functionlabel>
+        <functionlabel num="12" lockable="true" visible="true" functionImage="" functionImageSelected="">Brake Select</functionlabel>
+        <functionlabel num="13" lockable="true" visible="true" functionImage="" functionImageSelected="">Coupler</functionlabel>
+        <functionlabel num="14" lockable="true" visible="true" functionImage="" functionImageSelected="">Half Speed</functionlabel>
+        <functionlabel num="15" lockable="true" visible="true" functionImage="" functionImageSelected="">Handbrake</functionlabel>
+        <functionlabel num="16" lockable="true" visible="true" functionImage="" functionImageSelected="">HEP Mode</functionlabel>
+        <functionlabel num="17" lockable="true" visible="true" functionImage="" functionImageSelected="">Fuel Loading</functionlabel>
+        <functionlabel num="18" lockable="true" visible="true" functionImage="" functionImageSelected="">General Service</functionlabel>
+        <functionlabel num="20" lockable="true" visible="true" functionImage="" functionImageSelected="">Steam Generator</functionlabel>
+        <functionlabel num="21" lockable="true" visible="true" functionImage="" functionImageSelected="">Sander Valve</functionlabel>
+        <functionlabel num="22" lockable="true" visible="true" functionImage="" functionImageSelected="">Cab Chatter</functionlabel>
+        <functionlabel num="23" lockable="true" visible="true" functionImage="" functionImageSelected="">All Aboard</functionlabel>
+        <functionlabel num="24" lockable="true" visible="true" functionImage="" functionImageSelected="">FX3 Output</functionlabel>
+        <functionlabel num="25" lockable="true" visible="true" functionImage="" functionImageSelected="">FX4 Output</functionlabel>
+        <functionlabel num="26" lockable="true" visible="true" functionImage="" functionImageSelected="">FX5 Output</functionlabel>
+        <functionlabel num="27" lockable="true" visible="true" functionImage="" functionImageSelected="">FX6 Output</functionlabel>
+        <functionlabel num="28" lockable="true" visible="true" functionImage="" functionImageSelected="">FX7,8 Output</functionlabel>
+      </functionlabels>
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>TE</key>
+          <value>24 / 20 / 16</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>InspectionDate</key>
+          <value>12 / 08 / 2026</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>RosterGroup:SP</key>
+          <value>yes</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
     <locomotive id="SP 6402" fileName="SP_6402.xml" roadNumber="6402" roadName="Southern Pacific" mfg="Athearn" owner="209 Bruce Bloch" model="F7a" dccAddress="6402" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
       <dateUpdated>2019-06-11T22:44:57.000+00:00</dateUpdated>
       <decoder model="TSU-PNP EMD Diesels" family="Tsunami2 Diesel" comment="" maxFnNum="28" />
@@ -27069,7 +27224,7 @@ Group TE: 44 / 37 / 31</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 7127" fileName="SP_7127.xml" roadNumber="7127" roadName="Southern Pacific" mfg="Bowser" owner="J270 Matthew J Zepeda " model="C626" dccAddress="7127" comment="" developerID="-1" manufacturerID="141" productID="2140" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-08-11T19:02:27.700+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:54:29.192+00:00</dateUpdated>
       <decoder model="BLU-2200 GE Diesels" family="Blunami Diesel" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="7127" longaddress="yes" />
@@ -27110,7 +27265,7 @@ Group TE: 44 / 37 / 31</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>18 / 26</value>
+          <value>26 / 22 / 18</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -27301,7 +27456,7 @@ Group TE: 44 / 37 / 31</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 7342" fileName="SP_7342.xml" roadNumber="7342" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD40R" dccAddress="7342" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:33.824+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:54:43.735+00:00</dateUpdated>
       <decoder model="ECO-RTR SD40-2 w/DB" family="Econami Diesel OEM Athearn" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="7342" longaddress="yes" />
@@ -27328,7 +27483,7 @@ Group TE: 44 / 37 / 31</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>20 / 13</value>
+          <value>20 / 16 / 13</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -27400,7 +27555,7 @@ Group TE: 44 / 37 / 31</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 7372" fileName="SP_7372.xml" roadNumber="7372" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD40R" dccAddress="7372" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:33.875+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:54:55.032+00:00</dateUpdated>
       <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="7372" longaddress="yes" />
@@ -27412,7 +27567,7 @@ Group TE: 44 / 37 / 31</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>20 / 13</value>
+          <value>20 / 16 / 13</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -27473,7 +27628,7 @@ Group TE: 44 / 37 / 31</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 7530" fileName="SP_7530.xml" roadNumber="7530" roadName="Southern Pacific" mfg="Scale Trains" owner="148 Kevin Schiller" model="SD 45" dccAddress="7530" comment="" developerID="-1" manufacturerID="151" productID="33554588" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:33.942+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:55:17.715+00:00</dateUpdated>
       <decoder model="LokSound 5 DCC" family="ESU LokSound 5" comment="" maxFnNum="31" />
       <locoaddress>
         <dcclocoaddress number="7530" longaddress="yes" />
@@ -27492,7 +27647,7 @@ Group TE: 44 / 37 / 31</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>28 /  24 /  20</value>
+          <value>28 / 24 / 20</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -27544,7 +27699,7 @@ Group TE: 44 / 37 / 31</value>
       </soundlabels>
     </locomotive>
     <locomotive id="SP 7941" fileName="SP_7941.xml" roadNumber="7941" roadName="Southern Pacific" mfg="Atlas Gold" owner="257 Chris Holt" model="GP40-2" dccAddress="7941" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:33.981+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:55:43.656+00:00</dateUpdated>
       <decoder model="LokSound Select" family="ESU LokSound Select" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="7941" longaddress="yes" />
@@ -27563,7 +27718,7 @@ Group TE: 44 / 37 / 31</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>TE: 17 / 12</value>
+          <value>17 / 14 / 12</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -27572,7 +27727,7 @@ Group TE: 44 / 37 / 31</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 7956" fileName="SP_7956.xml" roadNumber="7956" roadName="Southern Pacific" mfg="Atlas Gold" owner="257 Chris Holt" model="GP40-2" dccAddress="7956" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.002+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:56:00.676+00:00</dateUpdated>
       <decoder model="LokSound Select" family="ESU LokSound Select" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="7956" longaddress="yes" />
@@ -27591,7 +27746,7 @@ Group TE: 44 / 37 / 31</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>TE: 17 / 12</value>
+          <value>17 / 14 / 12</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -27644,6 +27799,50 @@ Group TE: 44 / 37 / 31</value>
           <key>TE</key>
           <value>24 / 20 / 16
 Group TE: 44 / 37 / 31</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>RosterGroup:SP</key>
+          <value>yes</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+    <locomotive id="SP 8103" fileName="SP_8103.xml" roadNumber="8103" roadName="Southern Pacific" mfg="Athearn" owner="148 Kevin Schiller" model="F7B Ph1" dccAddress="8103" comment="" developerID="-1" manufacturerID="141" productID="2062" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2026-12-09T00:50:05.469+00:00</dateUpdated>
+      <decoder model="ECO-PNP Diesel" family="Econami Diesel" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="8103" longaddress="yes" />
+        <number>8103</number>
+        <protocol>dcc_long</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="0" lockable="true" visible="true" functionImage="" functionImageSelected="">Headlight</functionlabel>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">Bell</functionlabel>
+        <functionlabel num="2" lockable="false" visible="true" functionImage="" functionImageSelected="">Horn</functionlabel>
+        <functionlabel num="3" lockable="true" visible="true" functionImage="" functionImageSelected="">Short Horn</functionlabel>
+        <functionlabel num="4" lockable="true" visible="true" functionImage="" functionImageSelected="">Dynamic Brake</functionlabel>
+        <functionlabel num="5" lockable="true" visible="true" functionImage="" functionImageSelected="">RPM+</functionlabel>
+        <functionlabel num="6" lockable="true" visible="true" functionImage="" functionImageSelected="">RPM-</functionlabel>
+        <functionlabel num="7" lockable="true" visible="true" functionImage="" functionImageSelected="">Dimmer</functionlabel>
+        <functionlabel num="8" lockable="true" visible="true" functionImage="" functionImageSelected="">Mute</functionlabel>
+        <functionlabel num="9" lockable="true" visible="true" functionImage="" functionImageSelected="">Xing Signal</functionlabel>
+        <functionlabel num="11" lockable="true" visible="true" functionImage="" functionImageSelected="">Brake Function</functionlabel>
+        <functionlabel num="13" lockable="true" visible="true" functionImage="" functionImageSelected="">Coupler</functionlabel>
+        <functionlabel num="14" lockable="true" visible="true" functionImage="" functionImageSelected="">Half Speed</functionlabel>
+        <functionlabel num="23" lockable="true" visible="true" functionImage="" functionImageSelected="">All Aboard/Coach Doors</functionlabel>
+        <functionlabel num="24" lockable="true" visible="true" functionImage="" functionImageSelected="">FX3 Output</functionlabel>
+        <functionlabel num="25" lockable="true" visible="true" functionImage="" functionImageSelected="">FX4 Output</functionlabel>
+        <functionlabel num="26" lockable="true" visible="true" functionImage="" functionImageSelected="">FX5 Output</functionlabel>
+        <functionlabel num="27" lockable="true" visible="true" functionImage="" functionImageSelected="">FX6 Output</functionlabel>
+      </functionlabels>
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>TE</key>
+          <value>26 / 22 / 18</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>InspectionDate</key>
+          <value>12 / 08 / 2026</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -27874,7 +28073,7 @@ Group TE: 44 / 37 / 31</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 8251" fileName="SP_8251.xml" roadNumber="8251" roadName="Southern Pacific" mfg="Athearn" owner="148 Kevin Schiller" model="SD40T-2" dccAddress="8251" comment="" developerID="-1" manufacturerID="141" productID="2121" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.088+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:56:19.966+00:00</dateUpdated>
       <decoder model="TSU-21PNEM8 EMD-2 Diesels" family="Tsunami2 Diesel" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="8251" longaddress="yes" />
@@ -27915,7 +28114,7 @@ Group TE: 44 / 37 / 31</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>24 /  20 /  16</value>
+          <value>24 / 20 / 16</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -27972,8 +28171,52 @@ Group TE: 44 / 37 / 31</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>
+    <locomotive id="SP 8293" fileName="SP_8293.xml" roadNumber="8293" roadName="Southern Pacific" mfg="Athearn" owner="148 Kevin Schiller" model="F7B Ph1" dccAddress="8293" comment="" developerID="-1" manufacturerID="141" productID="2062" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2026-12-09T00:43:11.974+00:00</dateUpdated>
+      <decoder model="ECO-PNP Diesel" family="Econami Diesel" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="8293" longaddress="yes" />
+        <number>8293</number>
+        <protocol>dcc_long</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="0" lockable="true" visible="true" functionImage="" functionImageSelected="">Headlight</functionlabel>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">Bell</functionlabel>
+        <functionlabel num="2" lockable="false" visible="true" functionImage="" functionImageSelected="">Horn</functionlabel>
+        <functionlabel num="3" lockable="true" visible="true" functionImage="" functionImageSelected="">Short Horn</functionlabel>
+        <functionlabel num="4" lockable="true" visible="true" functionImage="" functionImageSelected="">Dynamic Brake</functionlabel>
+        <functionlabel num="5" lockable="true" visible="true" functionImage="" functionImageSelected="">RPM+</functionlabel>
+        <functionlabel num="6" lockable="true" visible="true" functionImage="" functionImageSelected="">RPM-</functionlabel>
+        <functionlabel num="7" lockable="true" visible="true" functionImage="" functionImageSelected="">Dimmer</functionlabel>
+        <functionlabel num="8" lockable="true" visible="true" functionImage="" functionImageSelected="">Mute</functionlabel>
+        <functionlabel num="9" lockable="true" visible="true" functionImage="" functionImageSelected="">Xing Signal</functionlabel>
+        <functionlabel num="11" lockable="true" visible="true" functionImage="" functionImageSelected="">Brake Function</functionlabel>
+        <functionlabel num="13" lockable="true" visible="true" functionImage="" functionImageSelected="">Coupler</functionlabel>
+        <functionlabel num="14" lockable="true" visible="true" functionImage="" functionImageSelected="">Half Speed</functionlabel>
+        <functionlabel num="23" lockable="true" visible="true" functionImage="" functionImageSelected="">All Aboard/Coach Doors</functionlabel>
+        <functionlabel num="24" lockable="true" visible="true" functionImage="" functionImageSelected="">FX3 Output</functionlabel>
+        <functionlabel num="25" lockable="true" visible="true" functionImage="" functionImageSelected="">FX4 Output</functionlabel>
+        <functionlabel num="26" lockable="true" visible="true" functionImage="" functionImageSelected="">FX5 Output</functionlabel>
+        <functionlabel num="27" lockable="true" visible="true" functionImage="" functionImageSelected="">FX6 Output</functionlabel>
+      </functionlabels>
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>TE</key>
+          <value>26 / 22 / 18</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>InspectionDate</key>
+          <value>12 / 08 / 2026</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>RosterGroup:SP</key>
+          <value>yes</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
     <locomotive id="SP 8296" fileName="SP_8296.xml" roadNumber="8296" roadName="Southern Pacific" mfg="Athearn" owner="209 Bruce Bloch" model="F7B" dccAddress="6452" comment="Do not separate from &lt;?p?&gt;SP6452 and SP8303" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.119+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:56:27.249+00:00</dateUpdated>
       <decoder model="F7" family="Tsunami Diesel Genesis OEM" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="6452" longaddress="yes" />
@@ -27997,7 +28240,7 @@ Group TE: 44 / 37 / 31</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>22 / 15
+          <value>22 / 18 / 15
 Group TE: 61 / 45</value>
         </keyvaluepair>
         <keyvaluepair>
@@ -28007,7 +28250,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 8303" fileName="SP_8303.xml" roadNumber="8303" roadName="Southern Pacific" mfg="Athearn" owner="209 Bruce Bloch" model="F7B" dccAddress="6452" comment="Do not separate from &lt;?p?&gt;SP6452 and SP8296" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.127+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:56:40.316+00:00</dateUpdated>
       <decoder model="F7" family="Tsunami Diesel Genesis OEM" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="6452" longaddress="yes" />
@@ -28031,7 +28274,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>22 / 15</value>
+          <value>22 / 18 / 15</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28085,7 +28328,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 8320" fileName="SP_8320.xml" roadNumber="8320" roadName="Southern Pacific" mfg="Scale Trains" owner="148 Kevin Schiller" model="SD 40T-2" dccAddress="8320" comment="" developerID="-1" manufacturerID="151" productID="33554588" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.147+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:56:49.741+00:00</dateUpdated>
       <decoder model="LokSound 5 DCC" family="ESU LokSound 5" comment="" maxFnNum="31" />
       <locoaddress>
         <dcclocoaddress number="8320" longaddress="yes" />
@@ -28104,7 +28347,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>28 20</value>
+          <value>28 / 24 / 20</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28117,7 +28360,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 8350" fileName="SP_8350.xml" roadNumber="8350" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD40T-2" dccAddress="8350" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.174+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:57:02.751+00:00</dateUpdated>
       <decoder model="ECO-RTR SD40T-2 w/gyra" family="Econami Diesel OEM Athearn" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="8350" longaddress="yes" />
@@ -28144,7 +28387,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>20 / 13</value>
+          <value>20 / 16 / 13</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28153,7 +28396,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 8351" fileName="SP_8351.xml" roadNumber="8351" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD40T-2" dccAddress="8351" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.184+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:57:08.284+00:00</dateUpdated>
       <decoder model="ECO-RTR SD40T-2 w/gyra" family="Econami Diesel OEM Athearn" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="8351" longaddress="yes" />
@@ -28180,7 +28423,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>20 / 13</value>
+          <value>20 / 16 / 13</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28255,7 +28498,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 8462" fileName="SP_8462.xml" roadNumber="8462" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD40R" dccAddress="8462" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.239+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:57:30.040+00:00</dateUpdated>
       <decoder model="ECO-RTR SD40 w/gyra" family="Econami Diesel OEM Athearn" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="8462" longaddress="yes" />
@@ -28282,7 +28525,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>TE: 17 / 12</value>
+          <value>17 / 14 / 12</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28327,7 +28570,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 8529" fileName="SP_8529.xml" roadNumber="8529" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD40T-2" dccAddress="8529" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.256+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:57:40.129+00:00</dateUpdated>
       <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="8529" longaddress="yes" />
@@ -28339,7 +28582,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>24 / 16</value>
+          <value>24 / 20 / 16</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28427,7 +28670,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 8597" fileName="SP_8597.xml" roadNumber="8597" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD45" dccAddress="8597" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.273+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:57:56.594+00:00</dateUpdated>
       <decoder model="ECO-RTR SD45 w/DB" family="Econami Diesel OEM Athearn" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="8597" longaddress="yes" />
@@ -28454,7 +28697,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>TE: 17 / 12</value>
+          <value>17 / 14 / 12</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28501,7 +28744,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 8702" fileName="SP_8702.xml" roadNumber="8597" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD45" dccAddress="8702" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.314+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:58:53.728+00:00</dateUpdated>
       <decoder model="ECO-RTR SD45 w/DB" family="Econami Diesel OEM Athearn" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="8702" longaddress="yes" />
@@ -28528,7 +28771,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>TE 51 / 18</value>
+          <value>26 / 20 / 18</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28558,7 +28801,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 8982" fileName="SP_8982.xml" roadNumber="8982" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD45" dccAddress="8982" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.340+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:58:59.101+00:00</dateUpdated>
       <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="8982" longaddress="yes" />
@@ -28570,7 +28813,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>22 / 15</value>
+          <value>22 / 18 / 15</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28600,7 +28843,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 9088" fileName="SP_9088.xml" roadNumber="9088" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD45 /w EE" dccAddress="9088" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.359+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:59:21.449+00:00</dateUpdated>
       <decoder model="DH123" family="Economy Series 3 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="9088" longaddress="yes" />
@@ -28612,7 +28855,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>TE: 17 / 12</value>
+          <value>17 / 14 / 12</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28642,7 +28885,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 9183" fileName="SP_9183.xml" roadNumber="9183" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD45T-2" dccAddress="9183" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.389+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:59:40.247+00:00</dateUpdated>
       <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="9183" longaddress="yes" />
@@ -28654,7 +28897,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>26 / 18</value>
+          <value>26 / 22 / 18</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28663,7 +28906,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 9191" fileName="SP_9191.xml" roadNumber="9191" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD45T-2" dccAddress="9191" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.398+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T00:59:56.888+00:00</dateUpdated>
       <decoder model="NMRA standard CV definitions" family="NMRA standard CV definitions" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="9191" longaddress="yes" />
@@ -28675,7 +28918,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>26  / 18</value>
+          <value>26 / 22 / 18</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28684,7 +28927,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 9192" fileName="SP_9192.xml" roadNumber="9192" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD45T-2" dccAddress="9192" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.408+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:00:13.028+00:00</dateUpdated>
       <decoder model="ECO-RTR SD40T-2 w/gyra" family="Econami Diesel OEM Athearn" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="9192" longaddress="yes" />
@@ -28711,7 +28954,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>20 / 13</value>
+          <value>20 / 16 / 13</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28737,7 +28980,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 9214" fileName="SP_9214.xml" roadNumber="9214" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD45T-2" dccAddress="9214" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.428+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:00:20.080+00:00</dateUpdated>
       <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="9214" longaddress="yes" />
@@ -28749,7 +28992,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>26 / 18</value>
+          <value>26 / 22 / 18</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28758,7 +29001,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 9231" fileName="SP_9231.xml" roadNumber="9231" roadName="Southern Pacific" mfg="Athearn RTR" owner="257 Chris Holt" model="SD45T-2" dccAddress="9231" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.437+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:00:26.257+00:00</dateUpdated>
       <decoder model="DH166D" family="Series 6 with FX3, silent, improved BEMF" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="9231" longaddress="yes" />
@@ -28770,7 +29013,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>26 / 18</value>
+          <value>26 / 22 / 18</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28843,7 +29086,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 9357" fileName="SP_9357.xml" roadNumber="9357" roadName="Southern Pacific" mfg="Athearn" owner="148 Kevin Schiller" model="SD45T-2" dccAddress="9357" comment="" developerID="-1" manufacturerID="141" productID="6241" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-04-04T21:27:31.179+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:00:52.786+00:00</dateUpdated>
       <decoder model="ECO-RTR SD40T-2 8" family="Econami Diesel OEM Athearn" comment="F5 Gyralight F6 Red emergency light" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="9357" longaddress="yes" />
@@ -28870,7 +29113,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>TE: 22, 18, 15</value>
+          <value>22 / 18 / 15</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -28925,7 +29168,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 9395" fileName="SP_9395.xml" roadNumber="9395" roadName="Southern Pacific" mfg="Athearn RTR" owner="148 Kevin Schiller" model="SD45T-2" dccAddress="9395" comment="" developerID="-1" manufacturerID="141" productID="2121" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.543+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:01:17.265+00:00</dateUpdated>
       <decoder model="TSU-21PNEM8 EMD-2 Diesels" family="Tsunami2 Diesel" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="9395" longaddress="yes" />
@@ -28966,7 +29209,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>24 /  20 /  16</value>
+          <value>24 / 20 / 16</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -29104,7 +29347,7 @@ Group TE: 61 / 45</value>
       </attributepairs>
     </locomotive>
     <locomotive id="SP 9824" fileName="SP_9824.xml" roadNumber="9824" roadName="Southern Pacific" mfg="Athearn Genesis" owner="257 Chris Holt" model="SD70M" dccAddress="9824" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-      <dateUpdated>2026-02-08T03:58:34.622+00:00</dateUpdated>
+      <dateUpdated>2026-12-09T01:01:29.176+00:00</dateUpdated>
       <decoder model="SD70M-2" family="Tsunami Diesel Genesis OEM" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="9824" longaddress="yes" />
@@ -29128,7 +29371,7 @@ Group TE: 61 / 45</value>
       <attributepairs>
         <keyvaluepair>
           <key>TE</key>
-          <value>20 / 13</value>
+          <value>20 / 16 / 13</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>RosterGroup:SP</key>
@@ -36792,7 +37035,7 @@ Group TE: 92 / 80 / 68</value>
       <soundlabels />
     </locomotive>
     <locomotive id="UR 300" fileName="UR_300.xml" roadNumber="300" roadName="Utah Railway" mfg="Atlas" owner="265 AJ Chier" model="RSD4" dccAddress="300" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="true" physicsTractionType="DIESEL_ELECTRIC" physicsWeightKg="0.0" physicsPowerKw="0.0" physicsTractiveEffortKn="0.0" physicsMaxSpeedKmh="0.0" physicsMechanicalTransmission="false">
-      <dateUpdated>2026-11-22T23:05:50.692+00:00</dateUpdated>
+      <dateUpdated>2026-09-19T18:40:55.141+00:00</dateUpdated>
       <decoder model="ECO-PNP Diesel" family="Econami Diesel" comment="" maxFnNum="28" />
       <locoaddress>
         <dcclocoaddress number="300" longaddress="yes" />
@@ -36822,16 +37065,8 @@ Group TE: 92 / 80 / 68</value>
       <soundlabels />
       <attributepairs>
         <keyvaluepair>
-          <key>physicsMaxSpeedUnit</key>
-          <value>KMH</value>
-        </keyvaluepair>
-        <keyvaluepair>
           <key>TE</key>
           <value>22 / 18 / 15</value>
-        </keyvaluepair>
-        <keyvaluepair>
-          <key>physicsPowerUnit</key>
-          <value>KW</value>
         </keyvaluepair>
         <keyvaluepair>
           <key>InspectedBy</key>
@@ -36840,14 +37075,6 @@ Group TE: 92 / 80 / 68</value>
         <keyvaluepair>
           <key>InspectionDate</key>
           <value> 09 / 19 / 2026</value>
-        </keyvaluepair>
-        <keyvaluepair>
-          <key>physicsTractiveEffortUnit</key>
-          <value>KN</value>
-        </keyvaluepair>
-        <keyvaluepair>
-          <key>physicsWeightUnit</key>
-          <value>T</value>
         </keyvaluepair>
       </attributepairs>
     </locomotive>

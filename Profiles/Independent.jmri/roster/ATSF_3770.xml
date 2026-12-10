@@ -2,7 +2,7 @@
 <!DOCTYPE locomotive-config SYSTEM "/xml/DTD/locomotive-config.dtd">
 <locomotive-config>
   <locomotive id="ATSF 3770" fileName="ATSF_3770.xml" roadNumber="3770" roadName="ATSF" mfg="Hallmark Brass" owner="257 Chris Holt" model="4-8-4 Northern" dccAddress="3770" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-    <dateUpdated>2026-02-08T03:58:25.749+00:00</dateUpdated>
+    <dateUpdated>2026-12-09T01:06:53.798+00:00</dateUpdated>
     <decoder model="TSU-2200 Steam" family="Tsunami2 Steam" comment="" maxFnNum="28" />
     <locoaddress>
       <dcclocoaddress number="3770" longaddress="yes" />
@@ -47,7 +47,7 @@
       </keyvaluepair>
       <keyvaluepair>
         <key>TE</key>
-        <value>22 / 15</value>
+        <value>22 / 18 / 15</value>
       </keyvaluepair>
     </attributepairs>
     <values>
@@ -1036,7 +1036,5 @@
       <CVvalue name="3.258" value="180" />
     </values>
   </locomotive>
-  <!--Written by JMRI version 5.15.3plus+jenkins+20260213T2025Z+R099362ba8c on Sat Feb 14 14:49:37 PST 2026-->
-  <!--Written by JMRI version 5.15.4plus+jenkins+20260305T1324Z+R2910b939945 on Thu Mar 05 17:20:52 PST 2026-->
-  <!--Written by JMRI version 5.19.1+R873303dbb6 on Sun Nov 22 12:52:39 PST 2026-->
+  <!--Written by JMRI version 5.19.1+R873303dbb6 on Thu Dec 10 14:49:39 PST 2026-->
 </locomotive-config>

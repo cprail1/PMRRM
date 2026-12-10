@@ -2,7 +2,7 @@
 <!DOCTYPE locomotive-config SYSTEM "/xml/DTD/locomotive-config.dtd">
 <locomotive-config>
   <locomotive id="ATSF 4010" fileName="ATSF_4010.xml" roadNumber="4010" roadName="ATSF" mfg="Athearn RTR" owner="257 Chris Holt" model="SD39" dccAddress="4010" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-    <dateUpdated>2026-02-08T03:58:25.796+00:00</dateUpdated>
+    <dateUpdated>2026-12-09T01:07:34.063+00:00</dateUpdated>
     <decoder model="DH126D" family="Economy Series 6 with FX3, silent" comment="" maxFnNum="28" />
     <locoaddress>
       <dcclocoaddress number="4010" longaddress="yes" />
@@ -18,7 +18,7 @@
       </keyvaluepair>
       <keyvaluepair>
         <key>TE</key>
-        <value>TE: 17 / 12</value>
+        <value>17 / 14 / 12</value>
       </keyvaluepair>
     </attributepairs>
     <values>
@@ -150,7 +150,5 @@
       <CVvalue name="106" value="0" />
     </values>
   </locomotive>
-  <!--Written by JMRI version 5.15.3plus+jenkins+20260213T2025Z+R099362ba8c on Sat Feb 14 14:49:40 PST 2026-->
-  <!--Written by JMRI version 5.15.4plus+jenkins+20260305T1324Z+R2910b939945 on Thu Mar 05 17:20:59 PST 2026-->
-  <!--Written by JMRI version 5.19.1+R873303dbb6 on Sun Nov 22 12:52:42 PST 2026-->
+  <!--Written by JMRI version 5.19.1+R873303dbb6 on Thu Dec 10 14:49:39 PST 2026-->
 </locomotive-config>

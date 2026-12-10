@@ -2,7 +2,7 @@
 <!DOCTYPE locomotive-config SYSTEM "/xml/DTD/locomotive-config.dtd">
 <locomotive-config>
   <locomotive id="ATSF 5155" fileName="ATSF_5155.xml" roadNumber="5155" roadName="ATSF" mfg="Scale Trains" owner="148 Kevin Schiller" model="SD40-2" dccAddress="5155" comment="" developerID="-1" manufacturerID="151" productID="33554588" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-    <dateUpdated>2026-02-08T03:58:26.073+00:00</dateUpdated>
+    <dateUpdated>2026-12-09T01:09:31.387+00:00</dateUpdated>
     <decoder model="LokSound 5 DCC" family="ESU LokSound 5" comment="" maxFnNum="31" />
     <locoaddress>
       <dcclocoaddress number="5155" longaddress="yes" />
@@ -24,12 +24,12 @@
         <value>yes</value>
       </keyvaluepair>
       <keyvaluepair>
-        <key>RosterGroup:ON LAYOUT</key>
-        <value>yes</value>
+        <key>TE</key>
+        <value>26 / 20 / 18</value>
       </keyvaluepair>
       <keyvaluepair>
-        <key>TE</key>
-        <value>26 /  20 /  18</value>
+        <key>RosterGroup:ON LAYOUT</key>
+        <value>yes</value>
       </keyvaluepair>
     </attributepairs>
     <values>
@@ -11881,7 +11881,5 @@
       <CVvalue name="16.12.378" value="0" />
     </values>
   </locomotive>
-  <!--Written by JMRI version 5.15.3plus+jenkins+20260213T2025Z+R099362ba8c on Sat Feb 14 14:49:58 PST 2026-->
-  <!--Written by JMRI version 5.15.4plus+jenkins+20260305T1324Z+R2910b939945 on Thu Mar 05 17:21:18 PST 2026-->
-  <!--Written by JMRI version 5.19.1+R873303dbb6 on Sun Nov 22 12:52:42 PST 2026-->
+  <!--Written by JMRI version 5.19.1+R873303dbb6 on Thu Dec 10 14:49:40 PST 2026-->
 </locomotive-config>

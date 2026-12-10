@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE locomotive-config SYSTEM "/xml/DTD/locomotive-config.dtd">
 <locomotive-config>
-  <locomotive id="SP 5334" fileName="SP_5334.xml" roadNumber="5334" roadName="Southern Pacific" mfg="Proto 2000" owner="214 Don Philpott" model="SD9" dccAddress="5334" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" physicsTractionType="DIESEL_ELECTRIC" physicsWeightKg="0.0" physicsPowerKw="0.0" physicsTractiveEffortKn="0.0" physicsMaxSpeedKmh="0.0" physicsMechanicalTransmission="false">
-    <dateUpdated>2026-02-08T03:58:33.188+00:00</dateUpdated>
+  <locomotive id="SP 5334" fileName="SP_5334.xml" roadNumber="5334" roadName="Southern Pacific" mfg="Proto 2000" owner="214 Don Philpott" model="SD9" dccAddress="5334" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+    <dateUpdated>2026-12-09T01:02:54.889+00:00</dateUpdated>
     <decoder model="WOW Diesel 121 SS4" family="WOW Diesel Sound Set 4" comment="" maxFnNum="28" />
     <locoaddress>
       <dcclocoaddress number="5334" longaddress="yes" />
@@ -33,12 +33,12 @@
     <soundlabels />
     <attributepairs>
       <keyvaluepair>
-        <key>RosterGroup:SP</key>
-        <value>yes</value>
+        <key>TE</key>
+        <value>24 / 20 / 16</value>
       </keyvaluepair>
       <keyvaluepair>
-        <key>TE</key>
-        <value>47 / 24 / 16</value>
+        <key>RosterGroup:SP</key>
+        <value>yes</value>
       </keyvaluepair>
     </attributepairs>
     <values>
@@ -1367,7 +1367,5 @@
       <CVvalue name="T3CV.6.0.25" value="15" />
     </values>
   </locomotive>
-  <!--Written by JMRI version 5.15.3plus+jenkins+20260213T2025Z+R099362ba8c on Sat Feb 14 14:59:37 PST 2026-->
-  <!--Written by JMRI version 5.15.4plus+jenkins+20260305T1324Z+R2910b939945 on Thu Mar 05 17:29:04 PST 2026-->
-  <!--Written by JMRI version 5.19.1+R873303dbb6 on Sun Nov 22 12:52:48 PST 2026-->
+  <!--Written by JMRI version 5.19.1+R873303dbb6 on Thu Dec 10 14:50:04 PST 2026-->
 </locomotive-config>

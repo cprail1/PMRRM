@@ -2,7 +2,7 @@
 <!DOCTYPE locomotive-config SYSTEM "/xml/DTD/locomotive-config.dtd">
 <locomotive-config>
   <locomotive id="SP 6042" fileName="SP_6042.xml" roadNumber="6042" roadName="Southern Pacific" mfg="Union Terminal" owner="148 Kevin Schiller" model="PA" dccAddress="6042" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-    <dateUpdated>2026-04-04T21:27:19.319+00:00</dateUpdated>
+    <dateUpdated>2026-12-09T00:51:01.060+00:00</dateUpdated>
     <decoder model="LokSound Select" family="ESU LokSound Select" comment="" maxFnNum="28" />
     <locoaddress>
       <dcclocoaddress number="6042" longaddress="yes" />
@@ -17,12 +17,12 @@
     </soundlabels>
     <attributepairs>
       <keyvaluepair>
-        <key>RosterGroup:SP</key>
-        <value>yes</value>
+        <key>TE</key>
+        <value>24 / 20 / 16</value>
       </keyvaluepair>
       <keyvaluepair>
-        <key>TE</key>
-        <value>TE: 24, 20, 16</value>
+        <key>RosterGroup:SP</key>
+        <value>yes</value>
       </keyvaluepair>
     </attributepairs>
     <values>
@@ -5441,5 +5441,5 @@
       <CVvalue name="16.4.384" value="0" />
     </values>
   </locomotive>
-  <!--Written by JMRI version 5.19.1+R873303dbb6 on Sun Nov 22 12:52:49 PST 2026-->
+  <!--Written by JMRI version 5.19.1+R873303dbb6 on Thu Dec 10 14:50:05 PST 2026-->
 </locomotive-config>

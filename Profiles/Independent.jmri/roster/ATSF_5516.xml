@@ -2,7 +2,7 @@
 <!DOCTYPE locomotive-config SYSTEM "/xml/DTD/locomotive-config.dtd">
 <locomotive-config>
   <locomotive id="ATSF 5516" fileName="ATSF_5516.xml" roadNumber="5516" roadName="ATSF" mfg="OMI" owner="148 Kevin Schiller" model="SD45-2B" dccAddress="5516" comment="" developerID="-1" manufacturerID="141" productID="2102" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-    <dateUpdated>2026-04-04T21:21:20.941+00:00</dateUpdated>
+    <dateUpdated>2026-12-09T01:09:49.999+00:00</dateUpdated>
     <decoder model="TSU-1100 EMD-2 Diesels" family="Tsunami2 Diesel" comment="" maxFnNum="28" />
     <locoaddress>
       <dcclocoaddress number="5516" longaddress="yes" />
@@ -46,12 +46,12 @@
         <value>yes</value>
       </keyvaluepair>
       <keyvaluepair>
-        <key>RosterGroup:ON LAYOUT</key>
-        <value>yes</value>
+        <key>TE</key>
+        <value>26 / 22 / 18</value>
       </keyvaluepair>
       <keyvaluepair>
-        <key>TE</key>
-        <value>26 /  22 /  18</value>
+        <key>RosterGroup:ON LAYOUT</key>
+        <value>yes</value>
       </keyvaluepair>
     </attributepairs>
     <values>
@@ -1002,5 +1002,5 @@
       <CVvalue name="16.3.258" value="180" />
     </values>
   </locomotive>
-  <!--Written by JMRI version 5.19.1+R873303dbb6 on Sun Nov 22 12:52:43 PST 2026-->
+  <!--Written by JMRI version 5.19.1+R873303dbb6 on Thu Dec 10 14:49:41 PST 2026-->
 </locomotive-config>
