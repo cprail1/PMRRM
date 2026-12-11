@@ -2,7 +2,7 @@
 <!DOCTYPE locomotive-config SYSTEM "/xml/DTD/locomotive-config.dtd">
 <locomotive-config>
   <locomotive id="ATSF 3755" fileName="ATSF_3755.xml" roadNumber="3755" roadName="ATSF" mfg="Broadway Limited Paragon 1" owner="223 Dan Wexler" model="4-8-4 Northern" dccAddress="3755" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-    <dateUpdated>2026-02-08T03:58:25.719+00:00</dateUpdated>
+    <dateUpdated>2026-12-09T01:06:36.103+00:00</dateUpdated>
     <decoder model="BLI ATSF 3751 4-8-4" family="QSI Steam" comment="" maxFnNum="28" />
     <locoaddress>
       <dcclocoaddress number="3755" longaddress="yes" />
@@ -17,12 +17,12 @@
         <value>yes</value>
       </keyvaluepair>
       <keyvaluepair>
-        <key>RosterGroup:DW</key>
-        <value>yes</value>
+        <key>TE</key>
+        <value>26 / 22 / 18</value>
       </keyvaluepair>
       <keyvaluepair>
-        <key>TE</key>
-        <value>26 / 18</value>
+        <key>RosterGroup:DW</key>
+        <value>yes</value>
       </keyvaluepair>
     </attributepairs>
     <values>
@@ -354,7 +354,5 @@
       <CVvalue name="56.254.12" value="0" />
     </values>
   </locomotive>
-  <!--Written by JMRI version 5.15.3plus+jenkins+20260213T2025Z+R099362ba8c on Sat Feb 14 14:49:32 PST 2026-->
-  <!--Written by JMRI version 5.15.4plus+jenkins+20260305T1324Z+R2910b939945 on Thu Mar 05 17:20:46 PST 2026-->
-  <!--Written by JMRI version 5.19.1+R873303dbb6 on Sun Nov 22 12:52:39 PST 2026-->
+  <!--Written by JMRI version 5.19.1+R873303dbb6 on Thu Dec 10 14:49:39 PST 2026-->
 </locomotive-config>
