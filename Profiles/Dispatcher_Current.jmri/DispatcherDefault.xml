@@ -3659,6 +3659,11 @@
       <comment>Button not connected to elex</comment>
     </sensor>
     <sensor inverted="false">
+      <systemName>IS121</systemName>
+      <userName>Reset Bend GW</userName>
+      <comment>Fires ResetGatewayDatagram script via route</comment>
+    </sensor>
+    <sensor inverted="false">
       <systemName>IS-LCC-Node-Bend_GW_25-06-14_Known_DCC_Switch_on</systemName>
     </sensor>
     <sensor inverted="false">
@@ -9819,8 +9824,8 @@
       <userName>YazooE-W-1</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F4.01.9E</held>
@@ -9850,8 +9855,8 @@
       <userName>YazooE-W-2</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F4.01.D6</held>
@@ -9881,8 +9886,8 @@
       <userName>FoxE-W-1</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F4.02.0D</held>
@@ -9912,8 +9917,8 @@
       <userName>FoxE-W-2</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F4.02.45</held>
@@ -9943,8 +9948,8 @@
       <userName>FoxE-W-3</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F4.02.7E</held>
@@ -9974,8 +9979,8 @@
       <userName>MidwayW-W-F</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F4.02.B5</held>
@@ -10005,8 +10010,8 @@
       <userName>Narrows-W-S</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F4.04.E5</held>
@@ -10036,8 +10041,8 @@
       <userName>Narrows-W-M</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F4.05.1D</held>
@@ -10067,8 +10072,8 @@
       <userName>BendW-E-1</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F0.01.9E</held>
@@ -10098,8 +10103,8 @@
       <userName>BendW-E-2</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F0.01.D6</held>
@@ -10129,8 +10134,8 @@
       <userName>BendW-E-3</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F0.02.0E</held>
@@ -10160,8 +10165,8 @@
       <userName>BendW-E-4</userName>
       <comment>BendW Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F0.02.46</held>
@@ -10191,8 +10196,8 @@
       <userName>UVint-E-M</userName>
       <comment>BendW Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F0.02.7E</held>
@@ -10222,8 +10227,8 @@
       <userName>UVint-W-M</userName>
       <comment>BendW Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F0.02.B6</held>
@@ -10253,8 +10258,8 @@
       <userName>BendE-W-A</userName>
       <comment>BendW Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F0.02.EE</held>
@@ -10284,8 +10289,8 @@
       <userName>BendE-W-B</userName>
       <comment>BendW Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F0.03.26</held>
@@ -10315,8 +10320,8 @@
       <userName>BendE-W-C</userName>
       <comment>BendW Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F0.03.5E</held>
@@ -10346,8 +10351,8 @@
       <userName>BendE-W-D</userName>
       <comment>BendW Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F0.03.96</held>
@@ -10377,8 +10382,8 @@
       <userName>DeltaW-E-4</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.02.EE</held>
@@ -10408,8 +10413,8 @@
       <userName>HudsonW-W-M</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.03.CE</held>
@@ -10439,8 +10444,8 @@
       <userName>HudsonW-W-S</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.04.06</held>
@@ -10470,8 +10475,8 @@
       <userName>MidwayW-W-M</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.04.AE</held>
@@ -10501,8 +10506,8 @@
       <userName>MidwayW-W-1</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.04.E6</held>
@@ -10532,8 +10537,8 @@
       <userName>MidwayW-W-2</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.05.1E</held>
@@ -10563,8 +10568,8 @@
       <userName>JacksonW-W-M</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.05.56</held>
@@ -10594,8 +10599,8 @@
       <userName>JacksonW-W-S</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.05.8E</held>
@@ -10625,8 +10630,8 @@
       <userName>JacksonW-W-I</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.05.C6</held>
@@ -10656,8 +10661,8 @@
       <userName>GaryE-E-M</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.01.9E</held>
@@ -10687,8 +10692,8 @@
       <userName>GaryE-E-S</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.01.D6</held>
@@ -10718,8 +10723,8 @@
       <userName>Lake-E-M</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.04.3E</held>
@@ -10749,8 +10754,8 @@
       <userName>Lake-E-S</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.04.76</held>
@@ -10780,8 +10785,8 @@
       <userName>Irvine-E-M</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.06.DE</held>
@@ -10811,8 +10816,8 @@
       <userName>Irvine-W-M</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.07.16</held>
@@ -10842,8 +10847,8 @@
       <userName>GaryW-W-M</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.03.5E</held>
@@ -10873,8 +10878,8 @@
       <userName>GaryW-W-S</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.03.96</held>
@@ -10904,8 +10909,8 @@
       <userName>HudsonE-E-M</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.04.3E</held>
@@ -10935,8 +10940,8 @@
       <userName>HudsonE-E-S</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.04.76</held>
@@ -10966,8 +10971,8 @@
       <userName>MidwayE-E-1</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.05.C6</held>
@@ -10997,8 +11002,8 @@
       <userName>MidwayE-E-2</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.05.FE</held>
@@ -11028,8 +11033,8 @@
       <userName>MidwayE-E-M</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.06.36</held>
@@ -11059,8 +11064,8 @@
       <userName>JacksonE-E-M</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.06.6E</held>
@@ -11090,8 +11095,8 @@
       <userName>JacksonE-E-S</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.06.A6</held>
@@ -11121,8 +11126,8 @@
       <userName>FoxW-E-M</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F4.02.EE</held>
@@ -11172,8 +11177,8 @@
       <userName>MidwayW-E-P</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.03.26</held>
@@ -11274,8 +11279,8 @@
       <userName>MidwayE-W-M</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.05.1E</held>
@@ -11325,8 +11330,8 @@
       <userName>YazooW-E-B</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F4.03.96</held>
@@ -11366,8 +11371,8 @@
       <userName>YazooW-E-A</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F4.04.06</held>
@@ -11407,8 +11412,8 @@
       <userName>YazooW-E-P</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F4.04.76</held>
@@ -11448,8 +11453,8 @@
       <userName>Narrows-E-M</userName>
       <comment>Osage Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F4.05.56</held>
@@ -11489,8 +11494,8 @@
       <userName>DeltaW-E-1</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.01.9E</held>
@@ -11530,8 +11535,8 @@
       <userName>DeltaW-E-2</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.02.0E</held>
@@ -11571,8 +11576,8 @@
       <userName>DeltaW-E-3</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.02.7E</held>
@@ -11612,8 +11617,8 @@
       <userName>HudsonW-E-M</userName>
       <comment>MidwayES Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F3.04.3E</held>
@@ -11653,8 +11658,8 @@
       <userName>GaryE-W-M</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.02.0E</held>
@@ -11694,8 +11699,8 @@
       <userName>ColtonW-E-1</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.02.7E</held>
@@ -11735,8 +11740,8 @@
       <userName>ColtonW-E-2</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.02.EE</held>
@@ -11776,8 +11781,8 @@
       <userName>ColtonW-E-3</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.03.5E</held>
@@ -11817,8 +11822,8 @@
       <userName>ColtonW-E-4</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.03.CE</held>
@@ -11858,8 +11863,8 @@
       <userName>Lake-W-M</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.04.AE</held>
@@ -11899,8 +11904,8 @@
       <userName>ColtonE-W-1</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.05.1E</held>
@@ -11940,8 +11945,8 @@
       <userName>ColtonE-W-2</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.05.8E</held>
@@ -11981,8 +11986,8 @@
       <userName>ColtonE-W-3</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.05.FE</held>
@@ -12022,8 +12027,8 @@
       <userName>ColtonE-W-4</userName>
       <comment>Irvine Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F1.06.6E</held>
@@ -12063,8 +12068,8 @@
       <userName>DeltaE-W-1</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.01.9E</held>
@@ -12104,8 +12109,8 @@
       <userName>DeltaE-W-2</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.02.0e</held>
@@ -12145,8 +12150,8 @@
       <userName>DeltaE-W-3</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.02.7E</held>
@@ -12186,8 +12191,8 @@
       <userName>DeltaE-W-4</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.02.EE</held>
@@ -12227,8 +12232,8 @@
       <userName>GaryW-E-M</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.03.CE</held>
@@ -12268,8 +12273,8 @@
       <userName>HudsonE-W-M</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.04.AE</held>
@@ -12309,8 +12314,8 @@
       <userName>JacksonE-W-M</userName>
       <comment>Jackson Pod</comment>
       <lit>
-        <lit>00.00.00.00.00.00</lit>
-        <notlit>00.00.00.00.00.00</notlit>
+        <lit />
+        <notlit />
       </lit>
       <held>
         <held>02.01.57.11.00.F2.06.DE</held>
@@ -17972,6 +17977,13 @@
       <comment>Dispatcher screen</comment>
       <routeOutputSensor systemName="Main init 2" state="INACTIVE" />
       <routeSensor systemName="IS70" mode="onActive" />
+    </route>
+    <route userName="Reset Bend GW">
+      <systemName>IO:AUTO:0030</systemName>
+      <userName>Reset Bend GW</userName>
+      <comment>Dispatcher HiRes screen button</comment>
+      <routeSensor systemName="IS121" mode="onActive" />
+      <routeScriptFile name="preference:ResetGatewayDatagram.py" />
     </route>
   </routes>
   <signalmastlogics class="jmri.managers.configurexml.DefaultSignalMastLogicManagerXml">
@@ -24043,6 +24055,22 @@
       </inconsistent>
       <iconmaps />
     </sensoricon>
+    <sensoricon sensor="Reset Bend GW" x="1555" y="1270" level="10" forcecontroloff="false" hidden="no" positionable="true" showtooltip="false" editable="false" momentary="true" icon="yes" class="jmri.jmrit.display.configurexml.SensorIconXml">
+      <tooltip>Send reset to the Gateway</tooltip>
+      <active url="program:resources/icons/USS/plate/levers/codeButton-Inactive.gif" degrees="0" scale="1.0">
+        <rotation>0</rotation>
+      </active>
+      <inactive url="program:resources/icons/USS/plate/levers/codeButton-Active.gif" degrees="0" scale="1.0">
+        <rotation>0</rotation>
+      </inactive>
+      <unknown url="program:resources/icons/USS/plate/levers/codeButton-unknown.gif" degrees="0" scale="1.0">
+        <rotation>0</rotation>
+      </unknown>
+      <inconsistent url="program:resources/icons/USS/plate/levers/codeButton-inconsistent.gif" degrees="0" scale="1.0">
+        <rotation>0</rotation>
+      </inconsistent>
+      <iconmaps />
+    </sensoricon>
     <memoryicon memory="Vista - Upton east" x="1785" y="1085" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="false" fontFamily="Dialog" fontname="Dialog" size="14" style="3" red="255" green="255" blue="1" hasBackground="no" fixedHeight="16" justification="centre" selectable="no" updateBlockValue="yes" class="jmri.jmrit.display.configurexml.MemoryIconXml" defaulticon="program:resources/icons/misc/X-red.gif">
       <tooltip>Vista - Upton East</tooltip>
     </memoryicon>
@@ -26782,6 +26810,7 @@
     <signalmasticon signalmast="JacksonE-E-M" x="1784" y="540" level="9" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="false" degrees="90" clickmode="2" litmode="true" scale="1.0" imageset="discriminated" class="jmri.jmrit.display.configurexml.SignalMastIconXml" />
     <signalmasticon signalmast="JacksonE-E-S" x="1779" y="575" level="9" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="false" degrees="90" clickmode="2" litmode="true" scale="1.0" imageset="discriminated" class="jmri.jmrit.display.configurexml.SignalMastIconXml" />
     <memoryicon memory="IMProgramStatus" x="1440" y="1240" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="false" fontFamily="Dialog" fontname="Dialog" size="16" style="1" red="0" green="0" blue="0" hasBackground="no" fixedWidth="250" justification="left" selectable="no" updateBlockValue="yes" class="jmri.jmrit.display.configurexml.MemoryIconXml" defaulticon="program:resources/icons/misc/X-red.gif" />
+    <positionablelabel x="1440" y="1275" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="false" text="Reset Gatewy" fontFamily="Dialog" fontname="Dialog" size="14" style="1" red="0" green="0" blue="0" hasBackground="no" fixedWidth="140" justification="left" class="jmri.jmrit.display.configurexml.PositionableLabelXml" />
     <layoutturnout ident="TO1" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showunknown="yes" showtooltip="yes" continuing="2" xcen="1200.0" ycen="605.0" xa="1220.0" ya="605.0" xb="1180.0" yb="605.0" xc="1190.0" yc="595.0" xd="1220.0" yd="605.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" turnoutname="MidwayYd E F approach" blockname="Midway East frt approach" connectaname="T226" connectbname="T242" connectcname="T4" />
     <layoutturnout ident="TO2" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showunknown="yes" showtooltip="yes" continuing="2" xcen="1160.0" ycen="565.0" xa="1145.0" ya="550.0" xb="1175.0" yb="580.0" xc="1185.0" yc="565.0" xd="1145.0" yd="550.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="MidwayYd E Engine pocket" blockname="Midway East 51-53 bypass" connectaname="T5" connectbname="T4" connectcname="T8" />
     <layoutturnout ident="TO3" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showunknown="yes" showtooltip="yes" continuing="2" xcen="1372.0" ycen="535.0" xa="1399.0" ya="535.0" xb="1345.0" yb="535.0" xc="1350.0" yc="560.0" xd="1399.0" yd="535.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="Lake" blockname="Lake" connectaname="T129" connectbname="T3" connectcname="T1">
@@ -27469,18 +27498,18 @@
   <filehistory>
     <operation>
       <type>app</type>
-      <date>Thu Nov 19 08:47:29 PST 2026</date>
+      <date>Thu Dec 10 12:03:56 EST 2026</date>
       <filename>PanelPro (v5.19.1)</filename>
     </operation>
     <operation>
       <type>Load OK</type>
-      <date>Thu Nov 19 08:47:42 PST 2026</date>
-      <filename>/C:/Users/Electrical Crew/OneDrive/PMRRM-repository/Profiles/Dispatcher_Work_in_Progress.jmri/DispatcherDefault.xml</filename>
+      <date>Thu Dec 10 12:04:11 EST 2026</date>
+      <filename>/Users/jake/Library/Mobile Documents/com~apple~CloudDocs/Trains/PMRRM/git_repos/PMRRM/Profiles/Dispatcher_Current.jmri/DispatcherDefault.xml</filename>
     </operation>
     <operation>
       <type>Store</type>
-      <date>Thu Nov 19 09:52:30 PST 2026</date>
-      <filename>C:\Users\Electrical Crew\OneDrive\PMRRM-repository\Profiles\Dispatcher_Work_in_Progress.jmri\DispatcherDefault.xml</filename>
+      <date>Thu Dec 10 12:13:32 EST 2026</date>
+      <filename>/Users/jake/Library/Mobile Documents/com~apple~CloudDocs/Trains/PMRRM/git_repos/PMRRM/Profiles/Dispatcher_Current.jmri/DispatcherDefault.xml</filename>
     </operation>
   </filehistory>
 </layout-config>

@@ -1,0 +1,2097 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="/xml/XSLT/panelfile-5-5-5.xsl" type="text/xsl"?>
+<layout-config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://jmri.org/xml/schema/layout-5-5-5.xsd">
+  <jmriversion>
+    <major>5</major>
+    <minor>19</minor>
+    <test>1</test>
+    <modifier />
+  </jmriversion>
+  <sensors class="jmri.jmrix.loconet.configurexml.LnSensorManagerXml">
+    <sensor inverted="false">
+      <systemName>LS4</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS5</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS7</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS8</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS9</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS10</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS11</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS12</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS13</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS14</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS15</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS16</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS17</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS18</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS19</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS20</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS21</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS22</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS23</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS24</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS25</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS26</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS27</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS28</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS29</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS30</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS31</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS32</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS33</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS34</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS35</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS36</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS37</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS38</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS39</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS40</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS41</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS42</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS43</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS44</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS45</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS46</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS47</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS48</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS49</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS50</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS51</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS52</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS53</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS54</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS55</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS56</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS57</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS58</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS59</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS60</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS61</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS62</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS63</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS64</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS65</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS66</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS67</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS68</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS69</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS70</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS71</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS72</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS73</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS74</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS75</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS76</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS77</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS78</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS79</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS80</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS81</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS82</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS83</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS84</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS85</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS86</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS87</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS88</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS89</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS90</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS91</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS92</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS93</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS94</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS95</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS96</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS97</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS98</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS99</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS100</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS101</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS102</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS103</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS104</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS105</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS106</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS107</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS108</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS109</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS110</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS111</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS112</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS113</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS114</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS115</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS116</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS117</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS118</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS119</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS120</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS121</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS122</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS123</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS124</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS125</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS126</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS127</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS128</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS129</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS130</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS131</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS132</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS133</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS134</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS136</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS141</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS142</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS143</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS144</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS145</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS146</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS147</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS148</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS149</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS150</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS151</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS152</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS153</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS154</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS155</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS156</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS157</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS158</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS159</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS160</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS161</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS162</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS163</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS164</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS165</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS166</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS167</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS168</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS169</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS170</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS171</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS172</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS173</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS174</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS175</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS176</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS177</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS178</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS179</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS180</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS181</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS182</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS183</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS184</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS185</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS186</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS187</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS188</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS189</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS190</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS191</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS192</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS193</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS194</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS195</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS196</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS197</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS198</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS199</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS200</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS201</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS202</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS203</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS204</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS205</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS206</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS207</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS208</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS209</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS210</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS211</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS212</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS213</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS214</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS215</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS216</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS217</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS218</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS219</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS220</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS221</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS222</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS223</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS224</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS233</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS234</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS235</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS236</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS237</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS238</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS239</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS240</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS241</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS242</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS243</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS244</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS245</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS246</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS247</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS248</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS249</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS250</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS251</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS252</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS253</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS254</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS255</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS256</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS257</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS258</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS259</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS260</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS261</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS262</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS263</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS264</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS265</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS266</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS267</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS268</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS269</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS270</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS271</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS272</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS273</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS274</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS275</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS276</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS277</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS278</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS279</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS280</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS281</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS282</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS283</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS284</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS285</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS286</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS287</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS288</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS289</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS290</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS291</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS292</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS293</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS294</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS295</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS296</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS297</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS298</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS299</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS300</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS301</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS302</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS303</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS304</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS313</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS314</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS315</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS316</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS317</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS318</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS319</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS320</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS322</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS323</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS324</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS325</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS326</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS327</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS328</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS329</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS330</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS331</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS332</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS333</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS334</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS335</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS336</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS337</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS338</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS339</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS340</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS341</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS342</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS343</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS344</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS353</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS354</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS355</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS356</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS357</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS358</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS359</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS360</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS361</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS362</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS363</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS364</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS365</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS367</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS368</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS369</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS370</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS371</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS372</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS373</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS374</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS375</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS376</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS377</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS378</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS379</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS380</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS381</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS382</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS383</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS384</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS385</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS386</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS387</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS388</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS389</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS390</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS391</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS392</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS393</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS394</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS395</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS396</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS397</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS398</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS401</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS402</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS403</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS404</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS405</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS406</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS407</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS408</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS425</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS426</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS427</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS428</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS429</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS430</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS431</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS432</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS433</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS434</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS435</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS436</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS437</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS438</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS439</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS440</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS441</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS442</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS443</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS444</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS445</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS446</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS447</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS448</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS449</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS450</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS451</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS452</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS453</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS454</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS455</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS456</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS457</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS458</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS459</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS460</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS461</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS462</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS463</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS464</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS497</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS498</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS499</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS500</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS501</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS502</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS503</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS504</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS505</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS506</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS507</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS508</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS509</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS510</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS511</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS512</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS513</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS514</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS515</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS516</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS517</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS518</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS519</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS520</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS521</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS522</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS523</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS524</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS525</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS526</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS527</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS528</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS529</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS530</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS531</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS532</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS533</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS534</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS535</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS536</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS537</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS538</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS539</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS540</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS542</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS543</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS544</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS553</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS554</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS555</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS556</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS557</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS558</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS559</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS561</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS562</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS563</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS564</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS565</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS566</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS567</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS568</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS569</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS571</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS572</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS573</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS574</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS575</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS576</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS577</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS578</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS579</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS580</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS581</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS582</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS583</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS584</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS585</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS586</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS587</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS588</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS589</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS590</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS591</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS592</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS602</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS603</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS604</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS605</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS606</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS607</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS608</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS633</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS634</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS635</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS636</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS637</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS638</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS639</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS640</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS641</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS642</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS643</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS644</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS645</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS646</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS647</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS648</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS649</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS650</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS651</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS652</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS653</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS654</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS657</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS658</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS659</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS660</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS661</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS662</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS663</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS664</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS665</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS666</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS667</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS668</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS669</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS670</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS671</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS672</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS673</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS674</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS675</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS676</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS677</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS678</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS679</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS680</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS681</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS682</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS683</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS684</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS685</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS686</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS687</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS689</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS690</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS691</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS692</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS693</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS694</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS695</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS696</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS697</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS698</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS699</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS700</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS701</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS702</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS703</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS704</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS921</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS922</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS923</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS925</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS926</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS927</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS928</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS933</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS934</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS1020</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS1021</systemName>
+    </sensor>
+  </sensors>
+  <sensors class="jmri.jmrix.internal.configurexml.InternalSensorManagerXml">
+    <defaultInitialState>unknown</defaultInitialState>
+    <sensor inverted="false">
+      <systemName>ISCLOCKRUNNING</systemName>
+    </sensor>
+  </sensors>
+  <turnouts class="jmri.jmrix.loconet.configurexml.LnTurnoutManagerXml">
+    <operations automate="false">
+      <operation name="NoFeedback" class="jmri.configurexml.turnoutoperations.NoFeedbackTurnoutOperationXml" interval="300" maxtries="2" />
+      <operation name="Raw" class="jmri.configurexml.turnoutoperations.RawTurnoutOperationXml" interval="300" maxtries="1" />
+      <operation name="Sensor" class="jmri.configurexml.turnoutoperations.SensorTurnoutOperationXml" interval="300" maxtries="3" />
+    </operations>
+    <defaultclosedspeed>Normal</defaultclosedspeed>
+    <defaultthrownspeed>Restricted</defaultthrownspeed>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT2</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT4</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT5</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT6</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT7</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT8</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT9</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT10</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT11</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT12</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT13</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT14</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT15</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT16</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT17</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT18</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT19</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT20</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT21</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT22</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT23</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT24</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT25</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT26</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT27</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT28</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT30</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT31</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT32</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT33</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT34</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT35</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT36</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT37</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT38</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT39</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT40</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT41</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT42</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT43</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT44</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT50</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT51</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT52</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT53</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT54</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT55</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT56</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT57</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT58</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT59</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT60</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT61</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT64</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT98</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT99</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT100</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT102</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT103</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT104</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT105</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT106</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT107</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT108</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT109</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT110</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT111</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT215</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT711</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT715</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT1201</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT1202</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT1203</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT1205</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT1206</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT1207</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT2021</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT2022</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT2025</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT2026</systemName>
+    </turnout>
+  </turnouts>
+  <memories class="jmri.managers.configurexml.DefaultMemoryManagerXml">
+    <memory value="2:52 PM">
+      <systemName>IMCURRENTTIME</systemName>
+    </memory>
+    <memory value="1.0">
+      <systemName>IMRATEFACTOR</systemName>
+    </memory>
+  </memories>
+  <signalmastlogics class="jmri.managers.configurexml.DefaultSignalMastLogicManagerXml">
+    <logicDelay>500</logicDelay>
+  </signalmastlogics>
+  <meters class="jmri.managers.configurexml.AbstractMeterManagerXml">
+    <meter>
+      <systemName>LVDB210(s/n211)InputCurrent</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDB210(s/n211)Voltage</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDB210(s/n37)InputCurrent</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDB210(s/n37)Voltage</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDB210(s/n387)InputCurrent</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDB210(s/n387)Voltage</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDB210(s/n397)InputCurrent</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDB210(s/n397)Voltage</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDB210(s/n407)InputCurrent</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDB210(s/n407)Voltage</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDB210(s/n474)InputCurrent</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDB210(s/n474)Voltage</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDB210(s/n489)InputCurrent</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDB210(s/n489)Voltage</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDCS240(s/n1436)InputCurrent</systemName>
+    </meter>
+    <meter>
+      <systemName>LVDCS240(s/n1436)Voltage</systemName>
+    </meter>
+    <meter>
+      <systemName>LV[0](s/n420)InputCurrent</systemName>
+    </meter>
+    <meter>
+      <systemName>LV[0](s/n420)Voltage</systemName>
+    </meter>
+  </meters>
+  <timebase class="jmri.jmrit.simpleclock.configurexml.SimpleTimebaseXml" time="Thu Dec 10 14:46:21 PST 2026" rate="1.0" startrate="1.0" run="yes" master="yes" sync="no" correct="no" display="no" startstopped="no" startrunning="yes" startsettime="no" startclockoption="0" showbutton="no" startsetrate="yes" />
+  <filehistory>
+    <operation>
+      <type>app</type>
+      <date>Thu Dec 10 14:46:16 PST 2026</date>
+      <filename>PanelPro (v5.19.1)</filename>
+    </operation>
+    <operation>
+      <type>Store</type>
+      <date>Thu Dec 10 14:52:41 PST 2026</date>
+      <filename>D:\GitHub\PMRRM\Profiles\Independent.jmri\Independant.xml</filename>
+    </operation>
+  </filehistory>
+  <!--Written by JMRI version 5.19.1+R873303dbb6 on Thu Dec 10 14:52:41 PST 2026-->
+</layout-config>
