@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE locomotive-config SYSTEM "/xml/DTD/locomotive-config.dtd">
-<locomotive-config>
+<?xml-stylesheet href="/xml/XSLT/locomotive.xsl" type="text/xsl"?>
+<locomotive-config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://jmri.org/xml/schema/locomotive-config.xsd">
+  <!--Written by JMRI version 5.19.1+R873303dbb6 on Thu Dec 10 17:28:53 PST 2026-->
   <locomotive id="SP 6393" fileName="SP_6393.xml" roadNumber="6393" roadName="Southern Pacific" mfg="Athearn" owner="148 Kevin Schiller" model="F7A Ph2" dccAddress="6393" comment="" developerID="-1" manufacturerID="141" productID="2111" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
-    <dateUpdated>2026-12-09T00:42:38.138+00:00</dateUpdated>
+    <dateUpdated>2026-12-11T01:28:53.935+00:00</dateUpdated>
     <decoder model="TSU-PNP8 EMD Diesels" family="Tsunami2 Diesel" comment="" maxFnNum="28" />
     <locoaddress>
       <dcclocoaddress number="6393" longaddress="yes" />
@@ -184,19 +185,19 @@
         <varValue item="Sound Option 5" value="0" state="FROMDEFAULT" />
         <varValue item="Sound Option 10" value="3" state="FROMDEFAULT" />
         <varValue item="Sound Option 16" value="1" state="FROMDEFAULT" />
-        <varValue item="Sound Setting 2" value="100" state="STORED" />
-        <varValue item="Sound Setting 4" value="105" state="STORED" />
-        <varValue item="Sound Setting 5" value="50" state="STORED" />
-        <varValue item="Sound Setting 6" value="105" state="STORED" />
-        <varValue item="Sound Setting 7" value="36" state="STORED" />
-        <varValue item="Sound Setting 8" value="50" state="STORED" />
-        <varValue item="Sound Setting 16" value="50" state="STORED" />
-        <varValue item="Sound Setting 17" value="0" state="STORED" />
-        <varValue item="Sound Setting 18" value="0" state="STORED" />
-        <varValue item="Sound Setting 20" value="0" state="STORED" />
-        <varValue item="Sound Setting 29" value="0" state="STORED" />
-        <varValue item="Sound Setting 31" value="0" state="STORED" />
-        <varValue item="Sound Setting 32" value="0" state="STORED" />
+        <varValue item="Sound Setting 2" value="100" state="FROMFILE" />
+        <varValue item="Sound Setting 4" value="105" state="FROMFILE" />
+        <varValue item="Sound Setting 5" value="50" state="FROMFILE" />
+        <varValue item="Sound Setting 6" value="105" state="FROMFILE" />
+        <varValue item="Sound Setting 7" value="36" state="FROMFILE" />
+        <varValue item="Sound Setting 8" value="50" state="FROMFILE" />
+        <varValue item="Sound Setting 16" value="50" state="FROMFILE" />
+        <varValue item="Sound Setting 17" value="0" state="FROMFILE" />
+        <varValue item="Sound Setting 18" value="0" state="FROMFILE" />
+        <varValue item="Sound Setting 20" value="0" state="FROMFILE" />
+        <varValue item="Sound Setting 29" value="0" state="FROMFILE" />
+        <varValue item="Sound Setting 31" value="0" state="FROMFILE" />
+        <varValue item="Sound Setting 32" value="0" state="FROMFILE" />
         <varValue item="Whistle Reverb Level" value="128" state="FROMDEFAULT" />
         <varValue item="Exhaust Reverb Level" value="0" state="FROMDEFAULT" />
         <varValue item="Air Pump Reverb Level" value="0" state="FROMDEFAULT" />
@@ -342,7 +343,7 @@
         <varValue item="Exhaust Low Volume Limit" value="0" state="FROMDEFAULT" />
         <varValue item="Exhaust High Volume Limit" value="255" state="FROMDEFAULT" />
         <varValue item="Motor Load Gain" value="0" state="FROMDEFAULT" />
-        <varValue item="EMF Feedback Cutout" value="0" state="READ" />
+        <varValue item="EMF Feedback Cutout" value="0" state="FROMFILE" />
         <varValue item="Packet Time-out Value" value="0" state="FROMDEFAULT" />
         <varValue item="Analog Power Conversion" value="1" state="FROMDEFAULT" />
         <varValue item="Advanced Group 1 Option 1" value="0" state="FROMDEFAULT" />
@@ -384,21 +385,21 @@
         <varValue item="Brightness 1" value="153" state="FROMDEFAULT" />
         <varValue item="Brightness 2" value="153" state="FROMDEFAULT" />
         <varValue item="Dimmer Level" value="153" state="FROMDEFAULT" />
-        <varValue item="Sound Group 3 Option 1" value="0" state="FROMDEFAULT" />
+        <varValue item="Sound Group 3 Option 1" value="254" state="STORED" />
         <varValue item="Advanced Group 1 Option 4" value="0" state="FROMFILE" />
         <varValue item="Advanced Group 1 Option 5" value="0" state="FROMFILE" />
-        <varValue item="Motor Option 2" value="204" state="READ" />
+        <varValue item="Motor Option 2" value="204" state="FROMFILE" />
         <varValue item="Sound Option 9" value="0" state="FROMDEFAULT" />
         <varValue item="Sound Option 11" value="0" state="FROMDEFAULT" />
         <varValue item="Sound Option 12" value="1" state="FROMDEFAULT" />
-        <varValue item="Sound Setting 1" value="192" state="STORED" />
-        <varValue item="Sound Setting 3" value="60" state="STORED" />
-        <varValue item="Sound Setting 10" value="50" state="STORED" />
-        <varValue item="Sound Setting 12" value="50" state="STORED" />
-        <varValue item="Sound Setting 13" value="50" state="STORED" />
-        <varValue item="Sound Setting 21" value="50" state="STORED" />
-        <varValue item="Sound Setting 22" value="50" state="STORED" />
-        <varValue item="Sound Setting 23" value="0" state="STORED" />
+        <varValue item="Sound Setting 1" value="192" state="FROMFILE" />
+        <varValue item="Sound Setting 3" value="60" state="FROMFILE" />
+        <varValue item="Sound Setting 10" value="50" state="FROMFILE" />
+        <varValue item="Sound Setting 12" value="50" state="FROMFILE" />
+        <varValue item="Sound Setting 13" value="50" state="FROMFILE" />
+        <varValue item="Sound Setting 21" value="50" state="FROMFILE" />
+        <varValue item="Sound Setting 22" value="50" state="FROMFILE" />
+        <varValue item="Sound Setting 23" value="0" state="FROMFILE" />
         <varValue item="Auto-Bell-On Set Point" value="1" state="FROMDEFAULT" />
         <varValue item="Auto-Bell On Time" value="15" state="FROMDEFAULT" />
         <varValue item="Sound Option 13" value="5" state="FROMDEFAULT" />
@@ -407,16 +408,16 @@
         <varValue item="Automatic Brake Squeal Enable (Analog Mode)" value="0" state="FROMDEFAULT" />
         <varValue item="Automatic Bell Enable" value="0" state="FROMDEFAULT" />
         <varValue item="Automatic Brake Squeal Enable" value="0" state="FROMDEFAULT" />
-        <varValue item="EMF Static Config" value="48" state="READ" />
-        <varValue item="EMF Dynamic Config" value="16" state="READ" />
-        <varValue item="EMF Option 1" value="180" state="READ" />
-        <varValue item="EMF Option 2" value="180" state="READ" />
-        <varValue item="Motor PWM Frequency" value="12" state="STORED" />
-        <varValue item="EMF Option 3" value="6" state="READ" />
-        <varValue item="EMF Option 4" value="150" state="READ" />
-        <varValue item="Motor Option 1" value="0" state="READ" />
-        <varValue item="EMF Enable" value="1" state="READ" />
-        <varValue item="Load Control" value="1" state="READ" />
+        <varValue item="EMF Static Config" value="48" state="FROMFILE" />
+        <varValue item="EMF Dynamic Config" value="16" state="FROMFILE" />
+        <varValue item="EMF Option 1" value="180" state="FROMFILE" />
+        <varValue item="EMF Option 2" value="180" state="FROMFILE" />
+        <varValue item="Motor PWM Frequency" value="12" state="FROMFILE" />
+        <varValue item="EMF Option 3" value="6" state="FROMFILE" />
+        <varValue item="EMF Option 4" value="150" state="FROMFILE" />
+        <varValue item="Motor Option 1" value="0" state="FROMFILE" />
+        <varValue item="EMF Enable" value="1" state="FROMFILE" />
+        <varValue item="Load Control" value="1" state="FROMFILE" />
         <varValue item="Analog Vstart" value="7" state="FROMDEFAULT" />
         <varValue item="Equalizer Control" value="0" state="FROMDEFAULT" />
         <varValue item="62 Hz Cut/Boost" value="128" state="FROMDEFAULT" />
@@ -445,8 +446,8 @@
         <varValue item="Vstart" value="0" state="FROMFILE" />
         <varValue item="Vhigh" value="0" state="FROMFILE" />
         <varValue item="Vmid" value="0" state="FROMFILE" />
-        <varValue item="Accel" value="5" state="STORED" />
-        <varValue item="Decel" value="5" state="STORED" />
+        <varValue item="Accel" value="5" state="FROMFILE" />
+        <varValue item="Decel" value="5" state="FROMFILE" />
         <varValue item="Decoder Version" value="0" state="FROMFILE" />
         <varValue item="Manufacturer" value="0" state="FROMFILE" />
         <varValue item="Analog Mode Function Status - F1" value="0" state="FROMFILE" />
@@ -691,12 +692,12 @@
         <varValue item="Master Brightness" value="255" state="FROMDEFAULT" />
         <varValue item="Advanced Group 1 Option 6" value="0" state="FROMFILE" />
         <varValue item="Advanced Group 1 Option 7" value="0" state="FROMFILE" />
-        <varValue item="Sound Setting 11" value="50" state="STORED" />
-        <varValue item="Sound Setting 26" value="0" state="STORED" />
-        <varValue item="Sound Setting 27" value="10" state="STORED" />
-        <varValue item="Sound Setting 28" value="30" state="STORED" />
-        <varValue item="Sound Setting 30" value="0" state="STORED" />
-        <varValue item="Sound Setting 33" value="0" state="STORED" />
+        <varValue item="Sound Setting 11" value="50" state="FROMFILE" />
+        <varValue item="Sound Setting 26" value="0" state="FROMFILE" />
+        <varValue item="Sound Setting 27" value="10" state="FROMFILE" />
+        <varValue item="Sound Setting 28" value="30" state="FROMFILE" />
+        <varValue item="Sound Setting 30" value="0" state="FROMFILE" />
+        <varValue item="Sound Setting 33" value="0" state="FROMFILE" />
         <varValue item="Bell Reverb Level" value="0" state="FROMDEFAULT" />
         <varValue item="Reverb169" value="0" state="FROMDEFAULT" />
         <varValue item="Reverb170" value="0" state="FROMDEFAULT" />
@@ -766,19 +767,19 @@
       <CVvalue name="123" value="0" state="FROMDEFAULT" />
       <CVvalue name="124" value="3" state="FROMDEFAULT" />
       <CVvalue name="125" value="1" state="FROMDEFAULT" />
-      <CVvalue name="129" value="100" state="STORED" />
-      <CVvalue name="131" value="105" state="STORED" />
-      <CVvalue name="132" value="50" state="STORED" />
-      <CVvalue name="133" value="105" state="STORED" />
-      <CVvalue name="134" value="36" state="STORED" />
-      <CVvalue name="135" value="50" state="STORED" />
-      <CVvalue name="143" value="50" state="STORED" />
-      <CVvalue name="144" value="0" state="STORED" />
-      <CVvalue name="145" value="0" state="STORED" />
-      <CVvalue name="147" value="0" state="STORED" />
-      <CVvalue name="156" value="0" state="STORED" />
-      <CVvalue name="158" value="0" state="STORED" />
-      <CVvalue name="159" value="0" state="STORED" />
+      <CVvalue name="129" value="100" state="FROMFILE" />
+      <CVvalue name="131" value="105" state="FROMFILE" />
+      <CVvalue name="132" value="50" state="FROMFILE" />
+      <CVvalue name="133" value="105" state="FROMFILE" />
+      <CVvalue name="134" value="36" state="FROMFILE" />
+      <CVvalue name="135" value="50" state="FROMFILE" />
+      <CVvalue name="143" value="50" state="FROMFILE" />
+      <CVvalue name="144" value="0" state="FROMFILE" />
+      <CVvalue name="145" value="0" state="FROMFILE" />
+      <CVvalue name="147" value="0" state="FROMFILE" />
+      <CVvalue name="156" value="0" state="FROMFILE" />
+      <CVvalue name="158" value="0" state="FROMFILE" />
+      <CVvalue name="159" value="0" state="FROMFILE" />
       <CVvalue name="161" value="128" state="FROMDEFAULT" />
       <CVvalue name="163" value="0" state="FROMDEFAULT" />
       <CVvalue name="164" value="0" state="FROMDEFAULT" />
@@ -856,7 +857,7 @@
       <CVvalue name="16.2.507" value="0" state="FROMDEFAULT" />
       <CVvalue name="16.2.508" value="255" state="FROMDEFAULT" />
       <CVvalue name="16.2.512" value="0" state="FROMDEFAULT" />
-      <CVvalue name="10" value="0" state="READ" />
+      <CVvalue name="10" value="0" state="FROMFILE" />
       <CVvalue name="11" value="0" state="FROMDEFAULT" />
       <CVvalue name="12" value="1" state="FROMDEFAULT" />
       <CVvalue name="15" value="0" state="FROMDEFAULT" />
@@ -876,33 +877,33 @@
       <CVvalue name="61" value="153" state="FROMDEFAULT" />
       <CVvalue name="62" value="153" state="FROMDEFAULT" />
       <CVvalue name="63" value="153" state="FROMDEFAULT" />
-      <CVvalue name="113" value="0" state="FROMDEFAULT" />
+      <CVvalue name="113" value="254" state="STORED" />
       <CVvalue name="117" value="0" state="FROMFILE" />
-      <CVvalue name="119" value="204" state="READ" />
+      <CVvalue name="119" value="204" state="FROMFILE" />
       <CVvalue name="126" value="128" state="FROMDEFAULT" />
-      <CVvalue name="128" value="192" state="STORED" />
-      <CVvalue name="130" value="60" state="STORED" />
-      <CVvalue name="137" value="50" state="STORED" />
-      <CVvalue name="139" value="50" state="STORED" />
-      <CVvalue name="140" value="50" state="STORED" />
-      <CVvalue name="148" value="50" state="STORED" />
-      <CVvalue name="149" value="50" state="STORED" />
-      <CVvalue name="150" value="0" state="STORED" />
+      <CVvalue name="128" value="192" state="FROMFILE" />
+      <CVvalue name="130" value="60" state="FROMFILE" />
+      <CVvalue name="137" value="50" state="FROMFILE" />
+      <CVvalue name="139" value="50" state="FROMFILE" />
+      <CVvalue name="140" value="50" state="FROMFILE" />
+      <CVvalue name="148" value="50" state="FROMFILE" />
+      <CVvalue name="149" value="50" state="FROMFILE" />
+      <CVvalue name="150" value="0" state="FROMFILE" />
       <CVvalue name="193" value="1" state="FROMDEFAULT" />
       <CVvalue name="194" value="15" state="FROMDEFAULT" />
       <CVvalue name="195" value="5" state="FROMDEFAULT" />
       <CVvalue name="196" value="3" state="FROMDEFAULT" />
       <CVvalue name="197" value="0" state="FROMDEFAULT" />
       <CVvalue name="198" value="0" state="FROMDEFAULT" />
-      <CVvalue name="209" value="48" state="READ" />
-      <CVvalue name="210" value="16" state="READ" />
-      <CVvalue name="211" value="180" state="READ" />
-      <CVvalue name="212" value="180" state="READ" />
-      <CVvalue name="213" value="12" state="STORED" />
-      <CVvalue name="214" value="6" state="READ" />
-      <CVvalue name="215" value="150" state="READ" />
-      <CVvalue name="216" value="0" state="READ" />
-      <CVvalue name="217" value="10" state="READ" />
+      <CVvalue name="209" value="48" state="FROMFILE" />
+      <CVvalue name="210" value="16" state="FROMFILE" />
+      <CVvalue name="211" value="180" state="FROMFILE" />
+      <CVvalue name="212" value="180" state="FROMFILE" />
+      <CVvalue name="213" value="12" state="FROMFILE" />
+      <CVvalue name="214" value="6" state="FROMFILE" />
+      <CVvalue name="215" value="150" state="FROMFILE" />
+      <CVvalue name="216" value="0" state="FROMFILE" />
+      <CVvalue name="217" value="10" state="FROMFILE" />
       <CVvalue name="218" value="7" state="FROMDEFAULT" />
       <CVvalue name="225" value="0" state="FROMDEFAULT" />
       <CVvalue name="226" value="128" state="FROMDEFAULT" />
@@ -925,8 +926,8 @@
       <CVvalue name="2" value="0" state="FROMFILE" />
       <CVvalue name="5" value="0" state="FROMFILE" />
       <CVvalue name="6" value="0" state="FROMFILE" />
-      <CVvalue name="3" value="5" state="STORED" />
-      <CVvalue name="4" value="5" state="STORED" />
+      <CVvalue name="3" value="5" state="FROMFILE" />
+      <CVvalue name="4" value="5" state="FROMFILE" />
       <CVvalue name="7" value="0" state="FROMFILE" />
       <CVvalue name="8" value="0" state="FROMFILE" />
       <CVvalue name="13" value="0" state="FROMFILE" />
@@ -1018,12 +1019,12 @@
       <CVvalue name="56" value="15" state="FROMDEFAULT" />
       <CVvalue name="64" value="255" state="FROMDEFAULT" />
       <CVvalue name="118" value="0" state="FROMFILE" />
-      <CVvalue name="138" value="50" state="STORED" />
-      <CVvalue name="153" value="0" state="STORED" />
-      <CVvalue name="154" value="10" state="STORED" />
-      <CVvalue name="155" value="30" state="STORED" />
-      <CVvalue name="157" value="0" state="STORED" />
-      <CVvalue name="160" value="0" state="STORED" />
+      <CVvalue name="138" value="50" state="FROMFILE" />
+      <CVvalue name="153" value="0" state="FROMFILE" />
+      <CVvalue name="154" value="10" state="FROMFILE" />
+      <CVvalue name="155" value="30" state="FROMFILE" />
+      <CVvalue name="157" value="0" state="FROMFILE" />
+      <CVvalue name="160" value="0" state="FROMFILE" />
       <CVvalue name="162" value="0" state="FROMDEFAULT" />
       <CVvalue name="169" value="0" state="FROMDEFAULT" />
       <CVvalue name="170" value="0" state="FROMDEFAULT" />
@@ -1062,5 +1063,4 @@
       <CVvalue name="16.3.258" value="180" state="FROMDEFAULT" />
     </values>
   </locomotive>
-  <!--Written by JMRI version 5.19.1+R873303dbb6 on Thu Dec 10 14:50:05 PST 2026-->
 </locomotive-config>
